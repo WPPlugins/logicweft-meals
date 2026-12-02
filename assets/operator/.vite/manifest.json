@@ -1,0 +1,90 @@
+{
+  "_Packing-BUbBTHuT.js": {
+    "file": "assets/Packing-BUbBTHuT.js",
+    "name": "Packing",
+    "isDynamicEntry": true,
+    "imports": [
+      "src/main.tsx",
+      "_PrintButton-w2ulx1gM.js"
+    ]
+  },
+  "_PrintButton-w2ulx1gM.js": {
+    "file": "assets/PrintButton-w2ulx1gM.js",
+    "name": "PrintButton",
+    "imports": [
+      "src/main.tsx"
+    ]
+  },
+  "_format-7vLd8Lfk.js": {
+    "file": "assets/format-7vLd8Lfk.js",
+    "name": "format"
+  },
+  "src/main.tsx": {
+    "file": "assets/main-D94QJCSQ.js",
+    "name": "main",
+    "src": "src/main.tsx",
+    "isEntry": true,
+    "dynamicImports": [
+      "src/screens/Production.tsx",
+      "_Packing-BUbBTHuT.js",
+      "src/screens/Routes.tsx",
+      "src/screens/Subscribers.tsx",
+      "src/screens/DayClose.tsx",
+      "src/screens/More.tsx"
+    ],
+    "css": [
+      "assets/main-CI2KDU6x.css"
+    ]
+  },
+  "src/screens/DayClose.tsx": {
+    "file": "assets/DayClose-DURIu4vQ.js",
+    "name": "DayClose",
+    "src": "src/screens/DayClose.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "src/main.tsx",
+      "_format-7vLd8Lfk.js"
+    ]
+  },
+  "src/screens/More.tsx": {
+    "file": "assets/More-Cs65XHpB.js",
+    "name": "More",
+    "src": "src/screens/More.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "src/main.tsx"
+    ]
+  },
+  "src/screens/Production.tsx": {
+    "file": "assets/Production-BpXu0sb3.js",
+    "name": "Production",
+    "src": "src/screens/Production.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "src/main.tsx",
+      "_format-7vLd8Lfk.js",
+      "_PrintButton-w2ulx1gM.js"
+    ]
+  },
+  "src/screens/Routes.tsx": {
+    "file": "assets/Routes-Bri-jhtH.js",
+    "name": "Routes",
+    "src": "src/screens/Routes.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "src/main.tsx",
+      "_Packing-BUbBTHuT.js",
+      "_PrintButton-w2ulx1gM.js"
+    ]
+  },
+  "src/screens/Subscribers.tsx": {
+    "file": "assets/Subscribers-qlBpWrXC.js",
+    "name": "Subscribers",
+    "src": "src/screens/Subscribers.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "src/main.tsx",
+      "_format-7vLd8Lfk.js"
+    ]
+  }
+}

@@ -1,0 +1,4375 @@
+# Copyright (C) 2026 LogicWeft
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: LogicWeft Meals – Meal Subscriptions, Weekly Menus and Tiffin Plans for WooCommerce 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/logicweft-meals\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-11-23T01:25:56+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: logicweft-meals\n"
+
+#. Plugin Name of the plugin
+#: logicweft-meals.php
+msgid "LogicWeft Meals – Meal Subscriptions, Weekly Menus and Tiffin Plans for WooCommerce"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: logicweft-meals.php
+msgid "https://logicweft.com/plugins"
+msgstr ""
+
+#. Description of the plugin
+#: logicweft-meals.php
+msgid "Meal plan subscriptions on WooCommerce for meal prep companies, tiffin services and diet meal plans: weekly menus, meal picks, skips and pauses before a cut-off, pay each cycle, and an Operator App for the kitchen, packers and drivers."
+msgstr ""
+
+#. Author of the plugin
+#: logicweft-meals.php
+msgid "LogicWeft"
+msgstr ""
+
+#. Author URI of the plugin
+#: logicweft-meals.php
+msgid "https://logicweft.com"
+msgstr ""
+
+#: src/Admin/ActivationNotice.php:45
+msgid "LogicWeft Meals is active. The setup takes under 10 minutes: your kind of business, a first plan and where you deliver."
+msgstr ""
+
+#: src/Admin/ActivationNotice.php:47
+msgid "Set up your meal plans"
+msgstr ""
+
+#: src/Admin/ActivationNotice.php:49
+msgid "Dismiss"
+msgstr ""
+
+#: src/Admin/InstallNotice.php:38
+msgid "LogicWeft Meals could not create its database tables."
+msgstr ""
+
+#. translators: %s: comma-separated database table names.
+#: src/Admin/InstallNotice.php:42
+#, php-format
+msgid "Missing: %s."
+msgstr ""
+
+#: src/Admin/InstallNotice.php:46
+msgid "Plans, menus and subscriptions stay off until they exist. It tries again each time you open the dashboard; if this notice stays, ask your host to check that the database user can create tables."
+msgstr ""
+
+#: src/Admin/Menu.php:34
+#: src/Admin/Menu.php:52
+#: src/Privacy/PolicyText.php:23
+msgid "LogicWeft Meals"
+msgstr ""
+
+#: src/Admin/Menu.php:35
+#: src/Operator/App.php:229
+#: src/Operator/App.php:230
+#: src/Operator/App.php:254
+#: src/Operator/Words.php:61
+#: src/Privacy/Privacy.php:162
+msgid "Meals"
+msgstr ""
+
+#: src/Admin/Menu.php:42
+msgid "Overview"
+msgstr ""
+
+#: src/Admin/Menu.php:53
+msgid "Meal plan subscriptions with weekly menus, meal picks, skips and pauses, pay each cycle, and kitchen, packing and delivery work, on WooCommerce."
+msgstr ""
+
+#: src/Admin/ProPage.php:57
+#: src/Admin/ProPage.php:87
+msgid "LogicWeft Meals Pro"
+msgstr ""
+
+#: src/Admin/ProPage.php:58
+msgid "Meals Pro"
+msgstr ""
+
+#: src/Admin/ProPage.php:72
+msgid "Automatic renewals"
+msgstr ""
+
+#: src/Admin/ProPage.php:72
+msgid "Charge each cycle to the customer's saved card or mandate through Stripe or Razorpay, with retries."
+msgstr ""
+
+#: src/Admin/ProPage.php:73
+msgid "Meal labels and nutrition"
+msgstr ""
+
+#: src/Admin/ProPage.php:73
+msgid "Print labels with ingredients, allergens and a use-by date, and show calories and macros per meal."
+msgstr ""
+
+#: src/Admin/ProPage.php:74
+msgid "WhatsApp and SMS"
+msgstr ""
+
+#: src/Admin/ProPage.php:74
+msgid "Send pick reminders, payment links and delivery updates through your own provider."
+msgstr ""
+
+#: src/Admin/ProPage.php:75
+msgid "Retention"
+msgstr ""
+
+#: src/Admin/ProPage.php:75
+msgid "Win-back emails after a pause or cancellation, and churn and revenue reports with CSV export."
+msgstr ""
+
+#: src/Admin/ProPage.php:88
+msgid "LogicWeft Meals is complete on its own. Pro is a separate, paid plugin for meal businesses that want cards charged automatically or more tools as they grow. It adds:"
+msgstr ""
+
+#: src/Admin/ProPage.php:94
+msgid "Your plans, menus, subscribers and orders stay where they are: Pro adds to them, and if you remove it, everything in LogicWeft Meals keeps working."
+msgstr ""
+
+#: src/Admin/ProPage.php:98
+msgid "Read about Pro on logicweft.com"
+msgstr ""
+
+#. translators: accessibility text for a link that opens in a new tab.
+#: src/Admin/ProPage.php:100
+msgid "(opens in a new tab)"
+msgstr ""
+
+#: src/Billing/Billing.php:197
+#: src/Subscriptions/SubscriptionService.php:591
+#: src/Subscriptions/SubscriptionService.php:783
+msgid "This meal plan is no longer available."
+msgstr ""
+
+#. translators: 1: staff member's name, 2: their note (may be empty).
+#: src/Billing/Billing.php:413
+#, php-format
+msgid "Marked paid in LogicWeft Meals by %1$s. %2$s"
+msgstr ""
+
+#: src/Billing/Billing.php:484
+msgid "Not paid within the grace period: the meal plan cycle was closed."
+msgstr ""
+
+#: src/Billing/Billing.php:641
+msgid "No extras left on this order."
+msgstr ""
+
+#. translators: %d: number of deliveries.
+#: src/Billing/CycleOrders.php:66
+#: src/Woo/Shipping.php:141
+#, php-format
+msgid "Meal delivery (%d delivery)"
+msgid_plural "Meal delivery (%d deliveries)"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/Billing/CycleOrders.php:74
+#: src/Billing/CycleOrders.php:159
+msgid "Skipped deliveries"
+msgstr ""
+
+#: src/Billing/CycleOrders.php:82
+msgid "Meal plan credit"
+msgstr ""
+
+#. translators: 1: meal name, 2: delivery date.
+#: src/Billing/CycleOrders.php:183
+#, php-format
+msgid "%1$s (extra, %2$s)"
+msgstr ""
+
+#: src/Billing/Deliveries.php:145
+#: src/Billing/Deliveries.php:244
+msgid "That delivery time is full on that day. Choose another time."
+msgstr ""
+
+#: src/Billing/Deliveries.php:159
+#: src/Billing/Deliveries.php:258
+#: src/Selections/Picks.php:202
+msgid "That day is full. Choose another meal or day."
+msgstr ""
+
+#: src/Billing/Jobs.php:239
+msgid "The extras on this order were not paid before the cut-off, so they were taken off your deliveries."
+msgstr ""
+
+#: src/Catalog/Allergens.php:30
+msgid "Gluten"
+msgstr ""
+
+#: src/Catalog/Allergens.php:31
+msgid "Crustaceans"
+msgstr ""
+
+#: src/Catalog/Allergens.php:32
+msgid "Eggs"
+msgstr ""
+
+#: src/Catalog/Allergens.php:33
+msgid "Fish"
+msgstr ""
+
+#: src/Catalog/Allergens.php:34
+msgid "Peanuts"
+msgstr ""
+
+#: src/Catalog/Allergens.php:35
+msgid "Soy"
+msgstr ""
+
+#: src/Catalog/Allergens.php:36
+msgid "Milk"
+msgstr ""
+
+#: src/Catalog/Allergens.php:37
+msgid "Tree nuts"
+msgstr ""
+
+#: src/Catalog/Allergens.php:38
+msgid "Celery"
+msgstr ""
+
+#: src/Catalog/Allergens.php:39
+msgid "Mustard"
+msgstr ""
+
+#: src/Catalog/Allergens.php:40
+msgid "Sesame"
+msgstr ""
+
+#: src/Catalog/Allergens.php:41
+msgid "Sulphites"
+msgstr ""
+
+#: src/Catalog/Allergens.php:42
+msgid "Lupin"
+msgstr ""
+
+#: src/Catalog/Allergens.php:43
+msgid "Molluscs"
+msgstr ""
+
+#: src/Catalog/DietLabels.php:30
+#: src/Setup/Presets.php:50
+#: src/Setup/Presets.php:107
+msgid "Vegetarian"
+msgstr ""
+
+#: src/Catalog/DietLabels.php:31
+msgid "Non-vegetarian"
+msgstr ""
+
+#: src/Catalog/DietLabels.php:32
+msgid "Contains egg"
+msgstr ""
+
+#: src/Catalog/DietLabels.php:33
+msgid "Vegan"
+msgstr ""
+
+#: src/Catalog/DietLabels.php:34
+#: src/Setup/Presets.php:79
+msgid "Jain"
+msgstr ""
+
+#: src/Catalog/DietLabels.php:35
+msgid "Gluten-free"
+msgstr ""
+
+#: src/Catalog/DietLabels.php:36
+msgid "Keto"
+msgstr ""
+
+#: src/Catalog/PlanRulesService.php:67
+#: src/Catalog/ProductTypes.php:173
+#: src/Menus/Admin/AdminStrings.php:89
+msgid "Kind"
+msgstr ""
+
+#: src/Catalog/PlanRulesService.php:68
+#: src/Catalog/ProductTypes.php:181
+#: src/Menus/Admin/AdminStrings.php:76
+msgid "Billing cycle"
+msgstr ""
+
+#: src/Catalog/PlanRulesService.php:69
+#: src/Catalog/ProductTypes.php:186
+#: src/Menus/Admin/AdminStrings.php:95
+#: src/Setup/SetupPage.php:408
+msgid "Meals per delivery"
+msgstr ""
+
+#: src/Catalog/PlanRulesService.php:70
+#: src/Catalog/ProductTypes.php:187
+#: src/Menus/Admin/AdminStrings.php:81
+#: src/Setup/SetupPage.php:410
+msgid "Delivery days"
+msgstr ""
+
+#: src/Catalog/PlanRulesService.php:71
+#: src/Catalog/ProductTypes.php:192
+#: src/Menus/Admin/AdminStrings.php:72
+msgid "Cut-off"
+msgstr ""
+
+#: src/Catalog/PlanRulesService.php:72
+#: src/Catalog/ProductTypes.php:197
+#: src/Menus/Admin/AdminStrings.php:79
+msgid "Days before"
+msgstr ""
+
+#: src/Catalog/PlanRulesService.php:73
+#: src/Catalog/ProductTypes.php:201
+msgid "At (local time)"
+msgstr ""
+
+#: src/Catalog/PlanRulesService.php:74
+#: src/Catalog/ProductTypes.php:212
+#: src/Menus/Admin/AdminStrings.php:80
+msgid "Meals not picked by the cut-off"
+msgstr ""
+
+#: src/Catalog/PlanRulesService.php:75
+#: src/Catalog/ProductTypes.php:220
+#: src/Menus/Admin/AdminStrings.php:117
+msgid "A skipped delivery"
+msgstr ""
+
+#: src/Catalog/PlanRulesService.php:76
+#: src/Catalog/ProductTypes.php:228
+#: src/Menus/Admin/AdminStrings.php:82
+msgid "Value of one delivery"
+msgstr ""
+
+#: src/Catalog/PlanRulesService.php:77
+#: src/Catalog/ProductTypes.php:238
+#: src/Menus/PlanMenuTab.php:115
+#: assets/storefront/storefront-Co00Bns5.js:1
+msgid "Extras"
+msgstr ""
+
+#: src/Catalog/PlanRulesService.php:78
+#: src/Catalog/ProductTypes.php:247
+#: src/Menus/Admin/AdminStrings.php:99
+msgid "Open to new customers"
+msgstr ""
+
+#: src/Catalog/ProductTypes.php:59
+#: src/Catalog/ProductTypes.php:94
+msgid "Meal"
+msgstr ""
+
+#: src/Catalog/ProductTypes.php:60
+#: src/Catalog/ProductTypes.php:100
+#: src/Woo/OrderDisplay.php:141
+#: src/Woo/OrderDisplay.php:185
+#: src/Woo/OrderDisplay.php:189
+#: assets/storefront/storefront-Co00Bns5.js:1
+msgid "Meal plan"
+msgstr ""
+
+#: src/Catalog/ProductTypes.php:147
+msgid "The price above is charged only when the meal is picked as a paid extra; included meals are part of the plan price."
+msgstr ""
+
+#: src/Catalog/ProductTypes.php:148
+msgid "Allergens"
+msgstr ""
+
+#: src/Catalog/ProductTypes.php:149
+msgid "Diet labels"
+msgstr ""
+
+#: src/Catalog/ProductTypes.php:152
+msgid "Add food preferences under Meals → Settings → Kitchen to mark the dishes that do not suit them."
+msgstr ""
+
+#: src/Catalog/ProductTypes.php:154
+msgid "Not suitable for"
+msgstr ""
+
+#: src/Catalog/ProductTypes.php:155
+msgid "Chef's choice never gives this dish to customers with these preferences, and the kitchen sees the flag."
+msgstr ""
+
+#: src/Catalog/ProductTypes.php:168
+msgid "The price above is the price of one cycle (a week or a month). Each cycle is paid through a normal WooCommerce order."
+msgstr ""
+
+#: src/Catalog/ProductTypes.php:205
+msgid "Once a week: this many days before the week's first delivery. Before each delivery: before each one."
+msgstr ""
+
+#: src/Catalog/ProductTypes.php:232
+#: src/Menus/Admin/AdminStrings.php:83
+msgid "What a skipped delivery is worth. Leave empty to use the cycle price divided by its deliveries."
+msgstr ""
+
+#: src/Catalog/ProductTypes.php:239
+msgid "Customers can add paid extras from the menu."
+msgstr ""
+
+#: src/Catalog/ProductTypes.php:248
+#: src/Menus/Admin/AdminStrings.php:100
+msgid "Untick to stop new subscriptions; current subscribers keep the plan."
+msgstr ""
+
+#: src/Catalog/ProductTypes.php:302
+msgid "Meal plan: someone else changed these rules. Reload the page to see their version."
+msgstr ""
+
+#. translators: %s: field name
+#: src/Catalog/ProductTypes.php:307
+#, php-format
+msgid "Meal plan: check \"%s\". The rules were not saved."
+msgstr ""
+
+#: src/DayClose/CashSource.php:107
+msgid "Unknown"
+msgstr ""
+
+#. translators: %d: product id.
+#: src/Deliveries/Cards.php:137
+#, php-format
+msgid "Meal #%d"
+msgstr ""
+
+#: src/Deliveries/StatusChange.php:350
+msgid "Completed by LogicWeft Meals: the last delivery of this cycle was delivered."
+msgstr ""
+
+#. translators: %s: a plan's name.
+#: src/Demo/CatalogPart.php:92
+#, php-format
+msgid "%s (demo)"
+msgstr ""
+
+#: src/Demo/CatalogPart.php:103
+msgid "Demo area"
+msgstr ""
+
+#: src/Demo/DemoData.php:28
+msgid "Dal tadka, jeera rice and roti"
+msgstr ""
+
+#: src/Demo/DemoData.php:29
+msgid "Rajma chawal"
+msgstr ""
+
+#: src/Demo/DemoData.php:30
+msgid "Paneer butter masala and paratha"
+msgstr ""
+
+#: src/Demo/DemoData.php:31
+msgid "Chole and bhature"
+msgstr ""
+
+#: src/Demo/DemoData.php:32
+msgid "Vegetable pulao and raita"
+msgstr ""
+
+#: src/Demo/DemoData.php:33
+msgid "Sambar, rice and poriyal"
+msgstr ""
+
+#: src/Demo/DemoData.php:34
+msgid "Egg curry and rice"
+msgstr ""
+
+#: src/Demo/DemoData.php:35
+msgid "Kadhi pakora and rice"
+msgstr ""
+
+#: src/Demo/DemoData.php:38
+msgid "Overnight oats with berries"
+msgstr ""
+
+#: src/Demo/DemoData.php:39
+msgid "Grilled chicken, quinoa and greens"
+msgstr ""
+
+#: src/Demo/DemoData.php:40
+msgid "Salmon, sweet potato and broccoli"
+msgstr ""
+
+#: src/Demo/DemoData.php:41
+msgid "Tofu and vegetable stir-fry"
+msgstr ""
+
+#: src/Demo/DemoData.php:42
+msgid "Lentil and spinach soup"
+msgstr ""
+
+#: src/Demo/DemoData.php:43
+msgid "Turkey chilli with brown rice"
+msgstr ""
+
+#: src/Demo/DemoData.php:44
+msgid "Greek yoghurt and nut granola"
+msgstr ""
+
+#: src/Demo/DemoData.php:45
+msgid "Chickpea and roasted vegetable salad"
+msgstr ""
+
+#: src/Demo/DemoData.php:49
+msgid "Chicken teriyaki bowl"
+msgstr ""
+
+#: src/Demo/DemoData.php:50
+msgid "Vegetable chilli"
+msgstr ""
+
+#: src/Demo/DemoData.php:51
+msgid "Salmon and greens"
+msgstr ""
+
+#: src/Demo/DemoData.php:52
+msgid "Paneer tikka bowl"
+msgstr ""
+
+#: src/Demo/DemoData.php:53
+msgid "Beef ragu with penne"
+msgstr ""
+
+#: src/Demo/DemoData.php:54
+msgid "Satay noodles"
+msgstr ""
+
+#: src/Demo/DemoData.php:55
+msgid "Chicken katsu curry"
+msgstr ""
+
+#: src/Demo/DemoData.php:56
+msgid "Lentil dal with rice"
+msgstr ""
+
+#: src/Demo/SubscribersPart.php:284
+msgid "Meal delivery"
+msgstr ""
+
+#: src/Demo/SubscribersPart.php:301
+msgid "Cash on delivery"
+msgstr ""
+
+#: src/Demo/SubscribersPart.php:301
+msgid "Paid online (demo)"
+msgstr ""
+
+#: src/Domain/CutoffMode.php:28
+#: src/Menus/Admin/AdminStrings.php:75
+#: src/Menus/Admin/SettingsLabels.php:107
+msgid "Once a week"
+msgstr ""
+
+#: src/Domain/CutoffMode.php:29
+#: src/Menus/Admin/AdminStrings.php:74
+#: src/Menus/Admin/SettingsLabels.php:108
+msgid "Before each delivery"
+msgstr ""
+
+#: src/Domain/CycleLength.php:28
+#: src/Menus/Admin/AdminStrings.php:78
+msgid "Weekly"
+msgstr ""
+
+#: src/Domain/CycleLength.php:29
+#: src/Menus/Admin/AdminStrings.php:77
+msgid "Monthly"
+msgstr ""
+
+#: src/Domain/CycleState.php:112
+#: src/Domain/DeliveryState.php:101
+msgid "Scheduled"
+msgstr ""
+
+#: src/Domain/CycleState.php:113
+msgid "Awaiting payment"
+msgstr ""
+
+#: src/Domain/CycleState.php:114
+msgid "Paid"
+msgstr ""
+
+#: src/Domain/CycleState.php:115
+msgid "Overdue"
+msgstr ""
+
+#: src/Domain/CycleState.php:116
+msgid "Unpaid, closed"
+msgstr ""
+
+#: src/Domain/CycleState.php:117
+#: src/Domain/DeliveryState.php:102
+#: src/Domain/HoldKind.php:28
+#: src/Operator/Words.php:63
+#: src/Operator/Words.php:232
+#: assets/storefront/storefront-Co00Bns5.js:1
+msgid "Skipped"
+msgstr ""
+
+#: src/Domain/CycleState.php:118
+#: src/Domain/DeliveryState.php:107
+#: src/Domain/SubscriptionState.php:104
+#: src/Operator/Words.php:68
+#: src/Operator/Words.php:222
+#: src/Woo/Emails.php:174
+msgid "Cancelled"
+msgstr ""
+
+#: src/Domain/CycleState.php:119
+msgid "Refunded"
+msgstr ""
+
+#: src/Domain/DefaultRule.php:28
+#: src/Menus/Admin/AdminStrings.php:108
+#: src/Menus/Admin/SettingsLabels.php:109
+msgid "Chef's choice"
+msgstr ""
+
+#: src/Domain/DefaultRule.php:29
+#: src/Menus/Admin/AdminStrings.php:109
+#: src/Menus/Admin/SettingsLabels.php:110
+msgid "Repeat last week's picks"
+msgstr ""
+
+#: src/Domain/DeliveryState.php:103
+#: src/Operator/Words.php:64
+#: src/Operator/Words.php:126
+msgid "Packed"
+msgstr ""
+
+#: src/Domain/DeliveryState.php:104
+#: src/Operator/Words.php:65
+#: src/Operator/Words.php:138
+#: src/Woo/Emails.php:171
+msgid "Out for delivery"
+msgstr ""
+
+#: src/Domain/DeliveryState.php:105
+#: src/Operator/Words.php:66
+#: src/Operator/Words.php:140
+#: src/Operator/Words.php:229
+msgid "Delivered"
+msgstr ""
+
+#: src/Domain/DeliveryState.php:106
+#: src/Operator/Words.php:67
+msgid "Delivery failed"
+msgstr ""
+
+#: src/Domain/HoldKind.php:29
+#: src/Domain/SubscriptionState.php:101
+#: src/Operator/Words.php:219
+#: src/Woo/Emails.php:172
+#: assets/storefront/storefront-Co00Bns5.js:1
+msgid "Paused"
+msgstr ""
+
+#: src/Domain/MenuStatus.php:28
+#: src/Menus/Admin/AdminStrings.php:136
+msgid "Draft"
+msgstr ""
+
+#: src/Domain/MenuStatus.php:29
+#: src/Menus/Admin/AdminStrings.php:164
+msgid "Published"
+msgstr ""
+
+#: src/Domain/PlanKind.php:28
+#: src/Menus/Admin/AdminStrings.php:91
+msgid "Choose your own"
+msgstr ""
+
+#: src/Domain/PlanKind.php:29
+#: src/Domain/SelectionSource.php:32
+#: src/Menus/Admin/AdminStrings.php:92
+msgid "Fixed menu"
+msgstr ""
+
+#: src/Domain/SelectionSource.php:30
+msgid "Picked"
+msgstr ""
+
+#: src/Domain/SelectionSource.php:31
+msgid "Default"
+msgstr ""
+
+#: src/Domain/SelectionSource.php:33
+msgid "Changed by staff"
+msgstr ""
+
+#: src/Domain/SkipPolicy.php:28
+#: src/Menus/Admin/AdminStrings.php:119
+#: src/Menus/Admin/SettingsLabels.php:111
+msgid "Take it off the next order"
+msgstr ""
+
+#: src/Domain/SkipPolicy.php:29
+#: src/Menus/Admin/AdminStrings.php:118
+#: src/Menus/Admin/SettingsLabels.php:112
+msgid "Add it to the customer's credit"
+msgstr ""
+
+#: src/Domain/SubscriptionState.php:99
+msgid "Waiting for first payment"
+msgstr ""
+
+#: src/Domain/SubscriptionState.php:100
+#: src/Operator/Words.php:218
+msgid "Active"
+msgstr ""
+
+#: src/Domain/SubscriptionState.php:102
+#: src/Operator/Words.php:220
+#: src/Woo/Emails.php:170
+msgid "Payment due"
+msgstr ""
+
+#: src/Domain/SubscriptionState.php:103
+#: src/Operator/Words.php:221
+msgid "Lapsed"
+msgstr ""
+
+#: src/Install/Roles.php:90
+#: src/Operator/App.php:209
+msgid "Business owner"
+msgstr ""
+
+#: src/Install/Roles.php:91
+#: src/Operator/App.php:212
+msgid "Meals manager"
+msgstr ""
+
+#: src/Install/Roles.php:92
+#: src/Operator/App.php:220
+#: src/Settings/Settings.php:90
+msgid "Kitchen"
+msgstr ""
+
+#: src/Install/Roles.php:93
+#: src/Operator/App.php:215
+msgid "Packer"
+msgstr ""
+
+#: src/Install/Roles.php:94
+#: src/Operator/App.php:218
+msgid "Driver"
+msgstr ""
+
+#: src/Menus/Admin/AdminStrings.php:27
+msgid "Actions"
+msgstr ""
+
+#: src/Menus/Admin/AdminStrings.php:28
+#: src/Operator/Words.php:47
+#: assets/storefront/storefront-Co00Bns5.js:1
+msgid "Cancel"
+msgstr ""
+
+#: src/Menus/Admin/AdminStrings.php:29
+#: src/Operator/Words.php:46
+msgid "Close"
+msgstr ""
+
+#: src/Menus/Admin/AdminStrings.php:30
+#: src/Menus/Admin/AdminStrings.php:178
+msgid "Closed"
+msgstr ""
+
+#: src/Menus/Admin/AdminStrings.php:31
+msgid "Someone else changed this. Reload to see the latest version, then make your change again."
+msgstr ""
+
+#: src/Menus/Admin/AdminStrings.php:32
+#: src/Operator/Words.php:40
+msgid "Someone else changed this"
+msgstr ""
+
+#: src/Menus/Admin/AdminStrings.php:33
+#: src/Operator/Words.php:51
+#: src/Operator/Words.php:53
+#: src/Operator/Words.php:206
+msgid "Day"
+msgstr ""
+
+#: src/Menus/Admin/AdminStrings.php:34
+msgid "Delete"
+msgstr ""
+
+#: src/Menus/Admin/AdminStrings.php:35
+msgid "Earlier"
+msgstr ""
+
+#: src/Menus/Admin/AdminStrings.php:36
+msgid "Edit"
+msgstr ""
+
+#: src/Menus/Admin/AdminStrings.php:37
+msgid "Something went wrong. Try again."
+msgstr ""
+
+#: src/Menus/Admin/AdminStrings.php:38
+msgid "This plan does not offer extras. Turn extras on in the plan's rules first."
+msgstr ""
+
+#: src/Menus/Admin/AdminStrings.php:39
+msgid "Check this value."
+msgstr ""
+
+#: src/Menus/Admin/AdminStrings.php:40
+msgid "A dish can only be offered on one of the plan's delivery days in this week."
+msgstr ""
+
+#: src/Menus/Admin/AdminStrings.php:41
+msgid "Only products of the type Meal can be on a menu."
+msgstr ""
+
+#: src/Menus/Admin/AdminStrings.php:42
+msgid "That product is not a meal plan."
+msgstr ""
+
+#: src/Menus/Admin/AdminStrings.php:43
+msgid "Choose the first day of a menu week."
+msgstr ""
+
+#: src/Menus/Admin/AdminStrings.php:44
+msgid "This must be after the start."
+msgstr ""
+
+#: src/Menus/Admin/AdminStrings.php:45
+msgid "This is out of range."
+msgstr ""
+
+#: src/Menus/Admin/AdminStrings.php:46
+msgid "This is required."
+msgstr ""
+
+#: src/Menus/Admin/AdminStrings.php:47
+msgid "A week can have up to 200 dishes."
+msgstr ""
+
+#: src/Menus/Admin/AdminStrings.php:48
+msgid "Later"
+msgstr ""
+
+#: src/Menus/Admin/AdminStrings.php:49
+msgid "This screen could not load"
+msgstr ""
+
+#: src/Menus/Admin/AdminStrings.php:50
+#: src/Menus/Admin/Screens.php:104
+#: src/Operator/Words.php:28
+#: src/Woo/Storefront.php:90
+#: assets/storefront/storefront-Co00Bns5.js:1
+msgid "Loading…"
+msgstr ""
+
+#: src/Menus/Admin/AdminStrings.php:51
+msgid "No limit"
+msgstr ""
+
+#: src/Menus/Admin/AdminStrings.php:52
+msgid "Not published"
+msgstr ""
+
+#: src/Menus/Admin/AdminStrings.php:53
+msgid "Off"
+msgstr ""
+
+#: src/Menus/Admin/AdminStrings.php:54
+msgid "On"
+msgstr ""
+
+#: src/Menus/Admin/AdminStrings.php:55
+#: src/Operator/Words.php:154
+#: src/Operator/Words.php:209
+msgid "Reason"
+msgstr ""
+
+#: src/Menus/Admin/AdminStrings.php:56
+msgid "Reload the latest version"
+msgstr ""
+
+#: src/Menus/Admin/AdminStrings.php:57
+msgid "Remove"
+msgstr ""
+
+#: src/Menus/Admin/AdminStrings.php:58
+#: src/Operator/Words.php:30
+msgid "Try again"
+msgstr ""
+
+#: src/Menus/Admin/AdminStrings.php:59
+#: src/Operator/Words.php:48
+msgid "Save"
+msgstr ""
+
+#: src/Menus/Admin/AdminStrings.php:60
+msgid "Not saved"
+msgstr ""
+
+#: src/Menus/Admin/AdminStrings.php:61
+#: src/Operator/Words.php:49
+msgid "Search"
+msgstr ""
+
+#: src/Menus/Admin/AdminStrings.php:62
+msgid "Order"
+msgstr ""
+
+#: src/Menus/Admin/AdminStrings.php:63
+msgid "Status"
+msgstr ""
+
+#: src/Menus/Admin/AdminStrings.php:64
+msgid "Time"
+msgstr ""
+
+#: src/Menus/Admin/AdminStrings.php:65
+#: src/Operator/Screens.php:48
+#: src/Operator/Words.php:74
+msgid "Today"
+msgstr ""
+
+#: src/Menus/Admin/AdminStrings.php:66
+msgid "0 means no limit."
+msgstr ""
+
+#: src/Menus/Admin/AdminStrings.php:68
+msgid "Add a meal plan"
+msgstr ""
+
+#. translators: %s: time zone name
+#: src/Menus/Admin/AdminStrings.php:70
+#, php-format
+msgid "At (%s)"
+msgstr ""
+
+#: src/Menus/Admin/AdminStrings.php:71
+msgid "Closed to new customers"
+msgstr ""
+
+#: src/Menus/Admin/AdminStrings.php:73
+msgid "Once a week: before the week's first delivery. Before each delivery: tiffin-style, skip tomorrow until tonight."
+msgstr ""
+
+#: src/Menus/Admin/AdminStrings.php:84
+msgid "Edit product"
+msgstr ""
+
+#: src/Menus/Admin/AdminStrings.php:85
+msgid "Edit rules"
+msgstr ""
+
+#: src/Menus/Admin/AdminStrings.php:86
+msgid "Offer paid extras"
+msgstr ""
+
+#: src/Menus/Admin/AdminStrings.php:87
+msgid "Dishes marked as extras on the menu can be added at their own price."
+msgstr ""
+
+#: src/Menus/Admin/AdminStrings.php:88
+msgid "First delivery for a new customer"
+msgstr ""
+
+#: src/Menus/Admin/AdminStrings.php:90
+msgid "Choose your own: customers pick from the week's menu. Fixed: the menu is what everyone gets."
+msgstr ""
+
+#. translators: %d: number of meals
+#: src/Menus/Admin/AdminStrings.php:94
+#, php-format
+msgid "%d per delivery"
+msgstr ""
+
+#: src/Menus/Admin/AdminStrings.php:96
+msgid "No meal plans yet. Add a product and choose the type Meal plan."
+msgstr ""
+
+#: src/Menus/Admin/AdminStrings.php:97
+msgid "Rules not saved yet"
+msgstr ""
+
+#: src/Menus/Admin/AdminStrings.php:98
+#: src/Operator/Words.php:173
+#: src/Privacy/Privacy.php:122
+msgid "Plan"
+msgstr ""
+
+#: src/Menus/Admin/AdminStrings.php:101
+msgid "Menus"
+msgstr ""
+
+#: src/Menus/Admin/AdminStrings.php:102
+msgid "A meal plan is a WooCommerce product of the type Meal plan; its price is the price of one cycle. Set how it runs here or in the product's Meal plan tab."
+msgstr ""
+
+#: src/Menus/Admin/AdminStrings.php:103
+msgid "Price"
+msgstr ""
+
+#. translators: %s: price
+#: src/Menus/Admin/AdminStrings.php:105
+#, php-format
+msgid "%s a month"
+msgstr ""
+
+#. translators: %s: price
+#: src/Menus/Admin/AdminStrings.php:107
+#, php-format
+msgid "%s a week"
+msgstr ""
+
+#: src/Menus/Admin/AdminStrings.php:110
+msgid "Rules"
+msgstr ""
+
+#. translators: %s: plan name
+#: src/Menus/Admin/AdminStrings.php:112
+#, php-format
+msgid "Rules for %s"
+msgstr ""
+
+#: src/Menus/Admin/AdminStrings.php:113
+msgid "Rules saved."
+msgstr ""
+
+#. translators: %s: date
+#: src/Menus/Admin/AdminStrings.php:115
+#, php-format
+msgid "Rules saved. Current subscribers get them from their next cycle (the first starts %s)."
+msgstr ""
+
+#: src/Menus/Admin/AdminStrings.php:116
+msgid "Save rules"
+msgstr ""
+
+#: src/Menus/Admin/AdminStrings.php:121
+msgid "Add dish"
+msgstr ""
+
+#: src/Menus/Admin/AdminStrings.php:122
+msgid "Add a meal"
+msgstr ""
+
+#: src/Menus/Admin/AdminStrings.php:123
+msgid "Chef's choice (rank)"
+msgstr ""
+
+#. translators: %s: dish name
+#: src/Menus/Admin/AdminStrings.php:125
+#, php-format
+msgid "Chef's choice: %s"
+msgstr ""
+
+#: src/Menus/Admin/AdminStrings.php:126
+msgid "Choose a dish…"
+msgstr ""
+
+#. translators: %s: why the day is closed
+#: src/Menus/Admin/AdminStrings.php:128
+#, php-format
+msgid "Closed: %s"
+msgstr ""
+
+#: src/Menus/Admin/AdminStrings.php:129
+msgid "Replace this week's dishes with last week's?"
+msgstr ""
+
+#: src/Menus/Admin/AdminStrings.php:130
+msgid "Copy last week"
+msgstr ""
+
+#: src/Menus/Admin/AdminStrings.php:131
+msgid "Create from last week"
+msgstr ""
+
+#: src/Menus/Admin/AdminStrings.php:132
+msgid "Create menu"
+msgstr ""
+
+#. translators: %s: date and time
+#: src/Menus/Admin/AdminStrings.php:134
+#, php-format
+msgid "Cut-off %s"
+msgstr ""
+
+#: src/Menus/Admin/AdminStrings.php:135
+#: src/Operator/Words.php:109
+#: templates/print/prep-sheet.php:32
+msgid "Dish"
+msgstr ""
+
+#: src/Menus/Admin/AdminStrings.php:137
+msgid "Every delivery day"
+msgstr ""
+
+#: src/Menus/Admin/AdminStrings.php:138
+msgid "Last week's dishes copied. Check them, then publish."
+msgstr ""
+
+#: src/Menus/Admin/AdminStrings.php:139
+msgid "Menu created."
+msgstr ""
+
+#. translators: %s: list of days
+#: src/Menus/Admin/AdminStrings.php:141
+#, php-format
+msgid "Add an included dish for: %s."
+msgstr ""
+
+#: src/Menus/Admin/AdminStrings.php:142
+msgid "Menu published. Customers see it now."
+msgstr ""
+
+#: src/Menus/Admin/AdminStrings.php:143
+msgid "Menu saved."
+msgstr ""
+
+#. translators: %s: dish name
+#: src/Menus/Admin/AdminStrings.php:145
+#, php-format
+msgid "Move %s down"
+msgstr ""
+
+#. translators: %s: dish name
+#: src/Menus/Admin/AdminStrings.php:147
+#, php-format
+msgid "Move %s up"
+msgstr ""
+
+#: src/Menus/Admin/AdminStrings.php:148
+msgid "No dishes yet. Add dishes below, or copy last week."
+msgstr ""
+
+#: src/Menus/Admin/AdminStrings.php:149
+msgid "No meals found."
+msgstr ""
+
+#: src/Menus/Admin/AdminStrings.php:150
+msgid "No menu"
+msgstr ""
+
+#: src/Menus/Admin/AdminStrings.php:151
+msgid "Add a meal plan first; each plan has its own weekly menu."
+msgstr ""
+
+#. translators: %s: food preferences
+#: src/Menus/Admin/AdminStrings.php:153
+#, php-format
+msgid "not for %s"
+msgstr ""
+
+#: src/Menus/Admin/AdminStrings.php:154
+msgid "Offered on"
+msgstr ""
+
+#. translators: %s: dish name
+#: src/Menus/Admin/AdminStrings.php:156
+#, php-format
+msgid "Day %s is offered on"
+msgstr ""
+
+#: src/Menus/Admin/AdminStrings.php:157
+msgid "Paid extra"
+msgstr ""
+
+#. translators: %s: dish name
+#: src/Menus/Admin/AdminStrings.php:159
+#, php-format
+msgid "Paid extra: %s"
+msgstr ""
+
+#. translators: 1: meals taken, 2: meals the kitchen can make
+#: src/Menus/Admin/AdminStrings.php:161
+#, php-format
+msgid "%1$d of %2$d meals taken"
+msgstr ""
+
+#: src/Menus/Admin/AdminStrings.php:162
+msgid "Publish"
+msgstr ""
+
+#: src/Menus/Admin/AdminStrings.php:163
+msgid "Publish changes"
+msgstr ""
+
+#. translators: %s: date and time
+#: src/Menus/Admin/AdminStrings.php:166
+#, php-format
+msgid "Published %s"
+msgstr ""
+
+#. translators: %s: dish name
+#: src/Menus/Admin/AdminStrings.php:168
+#, php-format
+msgid "Rank of %s"
+msgstr ""
+
+#: src/Menus/Admin/AdminStrings.php:169
+msgid "Save menu"
+msgstr ""
+
+#: src/Menus/Admin/AdminStrings.php:170
+msgid "Search meals"
+msgstr ""
+
+#: src/Menus/Admin/AdminStrings.php:171
+msgid "This week"
+msgstr ""
+
+#: src/Menus/Admin/AdminStrings.php:172
+msgid "Unsaved changes. Save the menu before you publish."
+msgstr ""
+
+#. translators: %s: the date the week starts
+#: src/Menus/Admin/AdminStrings.php:174
+#: src/Menus/PlanMenuTab.php:101
+#: assets/storefront/storefront-Co00Bns5.js:1
+#, php-format,js-format
+msgid "Week of %s"
+msgstr ""
+
+#. translators: %s: date.
+#: src/Menus/Admin/AdminStrings.php:177
+#: src/Operator/Words.php:224
+#, php-format
+msgid "Close %s"
+msgstr ""
+
+#. translators: %s: day
+#: src/Menus/Admin/AdminStrings.php:180
+#, php-format
+msgid "%s saved."
+msgstr ""
+
+#. translators: %s: meals per day from settings, or "No limit"
+#: src/Menus/Admin/AdminStrings.php:182
+#, php-format
+msgid "Meals the kitchen can make each day (the default is %s, in Settings → Kitchen), and days it is closed, such as public holidays. Nothing is delivered on a closed day."
+msgstr ""
+
+#: src/Menus/Admin/AdminStrings.php:183
+msgid "Meals (0 = no limit)"
+msgstr ""
+
+#. translators: %s: day
+#: src/Menus/Admin/AdminStrings.php:185
+#, php-format
+msgid "Meals on %s"
+msgstr ""
+
+#. translators: %s: day
+#: src/Menus/Admin/AdminStrings.php:187
+#, php-format
+msgid "Why %s is closed"
+msgstr ""
+
+#: src/Menus/Admin/AdminStrings.php:188
+msgid "Taken"
+msgstr ""
+
+#: src/Menus/Admin/AdminStrings.php:190
+msgid "Add a zone"
+msgstr ""
+
+#. translators: %d: how many more are not shown.
+#: src/Menus/Admin/AdminStrings.php:192
+#: src/Setup/SetupPage.php:604
+#, php-format
+msgid "and %d more"
+msgid_plural "and %d more"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: entries that are not postcodes
+#: src/Menus/Admin/AdminStrings.php:194
+#, php-format
+msgid "These are not postcodes: %s"
+msgstr ""
+
+#. translators: %s: zone name
+#: src/Menus/Admin/AdminStrings.php:196
+#, php-format
+msgid "Delete the zone %s?"
+msgstr ""
+
+#: src/Menus/Admin/AdminStrings.php:197
+msgid "Edit zone"
+msgstr ""
+
+#: src/Menus/Admin/AdminStrings.php:198
+msgid "No delivery zones yet. Customers can subscribe only where a zone covers their postcode."
+msgstr ""
+
+#: src/Menus/Admin/AdminStrings.php:199
+#: src/Setup/SetupPage.php:432
+msgid "Postcodes"
+msgstr ""
+
+#: src/Menus/Admin/AdminStrings.php:200
+msgid "One per line. Use SW1* for every postcode starting SW1 and 560001...560099 for a range."
+msgstr ""
+
+#: src/Menus/Admin/AdminStrings.php:201
+msgid "Save zone"
+msgstr ""
+
+#: src/Menus/Admin/AdminStrings.php:202
+msgid "Use this zone"
+msgstr ""
+
+#: src/Menus/Admin/AdminStrings.php:203
+msgid "Zone deleted."
+msgstr ""
+
+#. translators: %s: currency symbol
+#: src/Menus/Admin/AdminStrings.php:205
+#, php-format
+msgid "Fee per delivery (%s)"
+msgstr ""
+
+#: src/Menus/Admin/AdminStrings.php:206
+#: src/Setup/SetupPage.php:435
+msgid "Fee per delivery"
+msgstr ""
+
+#. translators: %s: currency symbol
+#: src/Menus/Admin/AdminStrings.php:208
+#, php-format
+msgid "Minimum per cycle (%s)"
+msgstr ""
+
+#: src/Menus/Admin/AdminStrings.php:209
+msgid "0 means no minimum."
+msgstr ""
+
+#: src/Menus/Admin/AdminStrings.php:210
+msgid "Minimum per cycle"
+msgstr ""
+
+#: src/Menus/Admin/AdminStrings.php:211
+#: src/Setup/SetupPage.php:429
+msgid "Zone name"
+msgstr ""
+
+#: src/Menus/Admin/AdminStrings.php:212
+msgid "When zones overlap, the first one in this order wins."
+msgstr ""
+
+#: src/Menus/Admin/AdminStrings.php:213
+msgid "Zone saved."
+msgstr ""
+
+#: src/Menus/Admin/AdminStrings.php:214
+msgid "Where you deliver. A customer's postcode is matched to the first zone that covers it; its fee is charged per delivery."
+msgstr ""
+
+#: src/Menus/Admin/AdminStrings.php:216
+msgid "Add a slot"
+msgstr ""
+
+#. translators: %s: slot name
+#: src/Menus/Admin/AdminStrings.php:218
+#, php-format
+msgid "Delete the slot %s?"
+msgstr ""
+
+#: src/Menus/Admin/AdminStrings.php:219
+msgid "Edit slot"
+msgstr ""
+
+#: src/Menus/Admin/AdminStrings.php:220
+#: src/Setup/SetupPage.php:442
+msgid "Ends"
+msgstr ""
+
+#: src/Menus/Admin/AdminStrings.php:221
+msgid "No delivery slots yet."
+msgstr ""
+
+#: src/Menus/Admin/AdminStrings.php:222
+msgid "Save slot"
+msgstr ""
+
+#: src/Menus/Admin/AdminStrings.php:223
+msgid "Offer this slot"
+msgstr ""
+
+#: src/Menus/Admin/AdminStrings.php:224
+msgid "Untick to stop new customers choosing it; current subscribers keep it."
+msgstr ""
+
+#: src/Menus/Admin/AdminStrings.php:225
+msgid "Deliveries per day"
+msgstr ""
+
+#: src/Menus/Admin/AdminStrings.php:226
+#: src/Setup/SetupPage.php:444
+msgid "Days"
+msgstr ""
+
+#: src/Menus/Admin/AdminStrings.php:227
+msgid "Slot deleted."
+msgstr ""
+
+#: src/Menus/Admin/AdminStrings.php:228
+#: src/Setup/SetupPage.php:406
+#: src/Setup/SetupPage.php:440
+msgid "Name"
+msgstr ""
+
+#: src/Menus/Admin/AdminStrings.php:229
+msgid "Shown to customers, for example Lunch 12:00–13:30."
+msgstr ""
+
+#: src/Menus/Admin/AdminStrings.php:230
+msgid "Slot saved."
+msgstr ""
+
+#. translators: %s: time zone name
+#: src/Menus/Admin/AdminStrings.php:232
+#, php-format
+msgid "Delivery windows customers choose once for their subscription. Times are in %s."
+msgstr ""
+
+#: src/Menus/Admin/AdminStrings.php:233
+#: src/Setup/SetupPage.php:441
+msgid "Starts"
+msgstr ""
+
+#: src/Menus/Admin/AdminStrings.php:235
+msgid "No settings in this tab."
+msgstr ""
+
+#: src/Menus/Admin/AdminStrings.php:236
+msgid "Save settings"
+msgstr ""
+
+#: src/Menus/Admin/AdminStrings.php:237
+msgid "Settings saved."
+msgstr ""
+
+#: src/Menus/Admin/AdminStrings.php:238
+msgid "Settings sections"
+msgstr ""
+
+#. translators: %d: number of changed settings
+#: src/Menus/Admin/AdminStrings.php:240
+#, php-format
+msgid "%d unsaved changes"
+msgstr ""
+
+#: src/Menus/Admin/Screens.php:47
+#: src/Privacy/PolicyText.php:32
+#: src/Privacy/Privacy.php:66
+#: src/Privacy/Privacy.php:117
+#: src/Woo/Storefront.php:45
+#: assets/storefront/storefront-Co00Bns5.js:1
+msgid "Meal plans"
+msgstr ""
+
+#: src/Menus/Admin/Screens.php:47
+#: src/Settings/Settings.php:88
+msgid "Plans"
+msgstr ""
+
+#: src/Menus/Admin/Screens.php:48
+msgid "Menu planner"
+msgstr ""
+
+#: src/Menus/Admin/Screens.php:49
+msgid "Kitchen days"
+msgstr ""
+
+#: src/Menus/Admin/Screens.php:50
+msgid "Delivery zones"
+msgstr ""
+
+#: src/Menus/Admin/Screens.php:51
+msgid "Delivery slots"
+msgstr ""
+
+#: src/Menus/Admin/Screens.php:52
+msgid "Settings"
+msgstr ""
+
+#: src/Menus/Admin/Screens.php:105
+msgid "This screen needs JavaScript."
+msgstr ""
+
+#: src/Menus/Admin/SettingsLabels.php:63
+msgid "Business type"
+msgstr ""
+
+#: src/Menus/Admin/SettingsLabels.php:63
+msgid "What you run. The setup wizard uses it to suggest plans and cut-offs."
+msgstr ""
+
+#: src/Menus/Admin/SettingsLabels.php:64
+msgid "Requests per visitor (10 minutes)"
+msgstr ""
+
+#: src/Menus/Admin/SettingsLabels.php:64
+msgid "Protects adding a plan to the cart from abuse. 0 turns the limit off."
+msgstr ""
+
+#: src/Menus/Admin/SettingsLabels.php:65
+msgid "Delete all data on uninstall"
+msgstr ""
+
+#: src/Menus/Admin/SettingsLabels.php:65
+msgid "Removes plans' rules, menus, subscriptions, deliveries and settings when the plugin is deleted. WooCommerce orders and products stay."
+msgstr ""
+
+#: src/Menus/Admin/SettingsLabels.php:66
+#: src/Setup/SetupPage.php:365
+msgid "Menu weeks start on"
+msgstr ""
+
+#: src/Menus/Admin/SettingsLabels.php:66
+msgid "The first day of each weekly menu and weekly cycle. Choose it before you plan menus: menus already planned keep the week they were planned for."
+msgstr ""
+
+#: src/Menus/Admin/SettingsLabels.php:67
+msgid "Weeks shown to customers"
+msgstr ""
+
+#: src/Menus/Admin/SettingsLabels.php:67
+msgid "Weeks of upcoming deliveries in My meal plan and of published menus on plan pages."
+msgstr ""
+
+#: src/Menus/Admin/SettingsLabels.php:68
+msgid "Cut-off for new plans"
+msgstr ""
+
+#: src/Menus/Admin/SettingsLabels.php:68
+msgid "Once a week, before the week's first delivery, or before each delivery."
+msgstr ""
+
+#: src/Menus/Admin/SettingsLabels.php:69
+msgid "Cut-off days before, for new plans"
+msgstr ""
+
+#: src/Menus/Admin/SettingsLabels.php:69
+msgid "Picks, skips and pauses close this many days before."
+msgstr ""
+
+#: src/Menus/Admin/SettingsLabels.php:70
+msgid "Cut-off time, for new plans"
+msgstr ""
+
+#: src/Menus/Admin/SettingsLabels.php:70
+msgid "Local time on the cut-off day."
+msgstr ""
+
+#: src/Menus/Admin/SettingsLabels.php:71
+msgid "Meals not picked by the cut-off, for new plans"
+msgstr ""
+
+#: src/Menus/Admin/SettingsLabels.php:71
+msgid "How a delivery is filled when the customer picked fewer meals than the plan includes."
+msgstr ""
+
+#: src/Menus/Admin/SettingsLabels.php:72
+msgid "A skipped delivery, for new plans"
+msgstr ""
+
+#: src/Menus/Admin/SettingsLabels.php:72
+msgid "Take its value off the next order, or add it to the customer's credit."
+msgstr ""
+
+#: src/Menus/Admin/SettingsLabels.php:73
+msgid "Prorate the first cycle"
+msgstr ""
+
+#: src/Menus/Admin/SettingsLabels.php:73
+msgid "A customer who starts mid-cycle pays only for the deliveries left in it."
+msgstr ""
+
+#: src/Menus/Admin/SettingsLabels.php:74
+msgid "Customers can pause"
+msgstr ""
+
+#: src/Menus/Admin/SettingsLabels.php:74
+msgid "Pause deliveries for a range of dates from My meal plan."
+msgstr ""
+
+#: src/Menus/Admin/SettingsLabels.php:75
+msgid "Customers can change plan"
+msgstr ""
+
+#: src/Menus/Admin/SettingsLabels.php:75
+msgid "The new plan starts with the next cycle."
+msgstr ""
+
+#: src/Menus/Admin/SettingsLabels.php:76
+msgid "Customers can cancel"
+msgstr ""
+
+#: src/Menus/Admin/SettingsLabels.php:76
+msgid "Deliveries already paid for still go out."
+msgstr ""
+
+#: src/Menus/Admin/SettingsLabels.php:77
+msgid "Create the cycle order (days before)"
+msgstr ""
+
+#: src/Menus/Admin/SettingsLabels.php:77
+msgid "The next cycle's order is created this many days before it starts, and the customer is asked to pay."
+msgstr ""
+
+#: src/Menus/Admin/SettingsLabels.php:78
+msgid "Days to pay before the plan lapses"
+msgstr ""
+
+#: src/Menus/Admin/SettingsLabels.php:78
+msgid "An unpaid cycle is void after this many days and the subscription lapses."
+msgstr ""
+
+#: src/Menus/Admin/SettingsLabels.php:79
+msgid "Order statuses that count as paid"
+msgstr ""
+
+#: src/Menus/Admin/SettingsLabels.php:79
+msgid "A cycle's deliveries are made once its order reaches one of these."
+msgstr ""
+
+#: src/Menus/Admin/SettingsLabels.php:80
+msgid "Customers can restart a lapsed plan"
+msgstr ""
+
+#: src/Menus/Admin/SettingsLabels.php:80
+msgid "Restarting creates a new cycle and its order."
+msgstr ""
+
+#: src/Menus/Admin/SettingsLabels.php:81
+msgid "Meals per kitchen day"
+msgstr ""
+
+#: src/Menus/Admin/SettingsLabels.php:81
+#: src/Setup/SetupPage.php:371
+msgid "0 means no limit. Change single days on the Kitchen days screen."
+msgstr ""
+
+#: src/Menus/Admin/SettingsLabels.php:82
+#: src/Privacy/Privacy.php:128
+#: assets/storefront/storefront-Co00Bns5.js:1
+msgid "Food preferences"
+msgstr ""
+
+#: src/Menus/Admin/SettingsLabels.php:82
+msgid "One per line, for example No nuts or Jain. Customers choose from this list; mark dishes that do not suit one in the meal's Meal tab. Renaming a line makes it a new preference."
+msgstr ""
+
+#: src/Menus/Admin/SettingsLabels.php:83
+msgid "Cancellation reasons"
+msgstr ""
+
+#: src/Menus/Admin/SettingsLabels.php:83
+msgid "One per line. Customers choose one when they cancel."
+msgstr ""
+
+#: src/Menus/Admin/SettingsLabels.php:84
+msgid "Customers choose a delivery slot"
+msgstr ""
+
+#: src/Menus/Admin/SettingsLabels.php:84
+msgid "A delivery slot must be chosen when subscribing."
+msgstr ""
+
+#: src/Menus/Admin/SettingsLabels.php:85
+msgid "Deliveries per slot for new slots"
+msgstr ""
+
+#: src/Menus/Admin/SettingsLabels.php:85
+msgid "0 means no limit. The starting value when you add a slot."
+msgstr ""
+
+#: src/Menus/Admin/SettingsLabels.php:86
+msgid "Drivers record cash"
+msgstr ""
+
+#: src/Menus/Admin/SettingsLabels.php:86
+msgid "For cash on delivery orders, the driver records the cash collected."
+msgstr ""
+
+#: src/Menus/Admin/SettingsLabels.php:87
+msgid "Complete orders when delivered"
+msgstr ""
+
+#: src/Menus/Admin/SettingsLabels.php:87
+msgid "A cycle order becomes Completed when its last delivery is done."
+msgstr ""
+
+#: src/Menus/Admin/SettingsLabels.php:88
+msgid "Pick reminder (hours before the cut-off)"
+msgstr ""
+
+#: src/Menus/Admin/SettingsLabels.php:88
+msgid "Reminds customers who have not picked their meals. 0 turns it off."
+msgstr ""
+
+#: src/Menus/Admin/SettingsLabels.php:89
+msgid "Send \"Out for delivery\" emails"
+msgstr ""
+
+#: src/Menus/Admin/SettingsLabels.php:89
+msgid "Sent when the driver starts the route."
+msgstr ""
+
+#: src/Menus/Admin/SettingsLabels.php:90
+msgid "Quiet hours start"
+msgstr ""
+
+#: src/Menus/Admin/SettingsLabels.php:90
+msgid "Reminder emails wait until quiet hours end. Leave both empty to send at any time."
+msgstr ""
+
+#: src/Menus/Admin/SettingsLabels.php:91
+msgid "Quiet hours end"
+msgstr ""
+
+#: src/Menus/Admin/SettingsLabels.php:92
+msgid "Operator App address"
+msgstr ""
+
+#: src/Menus/Admin/SettingsLabels.php:92
+msgid "The app opens at yoursite.com/this-address/. Staff sign in with their WordPress account."
+msgstr ""
+
+#: src/Menus/Admin/SettingsLabels.php:103
+msgid "Meal prep"
+msgstr ""
+
+#: src/Menus/Admin/SettingsLabels.php:104
+#: src/Setup/Presets.php:29
+msgid "Tiffin service"
+msgstr ""
+
+#: src/Menus/Admin/SettingsLabels.php:105
+#: src/Setup/Presets.php:30
+msgid "Diet meal plans"
+msgstr ""
+
+#: src/Menus/Admin/SettingsLabels.php:106
+#: src/Operator/Words.php:153
+msgid "Other"
+msgstr ""
+
+#: src/Menus/Admin/SettingsLabels.php:113
+msgid "Processing"
+msgstr ""
+
+#: src/Menus/Admin/SettingsLabels.php:114
+msgid "Completed"
+msgstr ""
+
+#: src/Menus/Admin/SettingsLabels.php:115
+msgid "On hold"
+msgstr ""
+
+#: src/Menus/PlanMenuTab.php:49
+msgid "Menu"
+msgstr ""
+
+#. translators: %s: allergens, comma separated
+#: src/Menus/PlanMenuTab.php:149
+#: assets/storefront/storefront-Co00Bns5.js:1
+#, php-format,js-format
+msgid "Contains: %s"
+msgstr ""
+
+#: src/Operator/App.php:255
+msgid "Turn on JavaScript to use the Meals app."
+msgstr ""
+
+#: src/Operator/App.php:256
+msgid "The Meals app is not built. Run pnpm build."
+msgstr ""
+
+#: src/Operator/App.php:257
+msgid "No access to the Meals app"
+msgstr ""
+
+#: src/Operator/App.php:258
+msgid "Your account is not a staff account. Ask the business owner to give you a staff role."
+msgstr ""
+
+#: src/Operator/App.php:259
+msgid "Log in as someone else"
+msgstr ""
+
+#: src/Operator/Screens.php:49
+#: src/Operator/Words.php:108
+msgid "Production"
+msgstr ""
+
+#: src/Operator/Screens.php:50
+#: src/Operator/Words.php:123
+msgid "Packing"
+msgstr ""
+
+#: src/Operator/Screens.php:51
+#: src/Operator/Words.php:133
+msgid "Routes"
+msgstr ""
+
+#: src/Operator/Screens.php:52
+#: src/Operator/Words.php:91
+msgid "Subscribers"
+msgstr ""
+
+#: src/Operator/Screens.php:53
+msgid "Day close"
+msgstr ""
+
+#: src/Operator/Screens.php:54
+#: src/Operator/Words.php:270
+msgid "More"
+msgstr ""
+
+#: src/Operator/StaffNotes.php:43
+msgid "This change cannot be made from the app."
+msgstr ""
+
+#: src/Operator/StaffNotes.php:49
+#: src/Rest/OpsSubscribersController.php:242
+msgid "That subscriber was not found."
+msgstr ""
+
+#: src/Operator/StaffNotes.php:61
+msgid "Someone else changed this subscriber. Check it and try again."
+msgstr ""
+
+#. translators: %d: product id.
+#: src/Operator/SubscriberCards.php:205
+#, php-format
+msgid "Plan #%d"
+msgstr ""
+
+#: src/Operator/Words.php:25
+msgid "Screens"
+msgstr ""
+
+#: src/Operator/Words.php:26
+msgid "You cannot open this screen"
+msgstr ""
+
+#: src/Operator/Words.php:27
+msgid "Your role does not include it. Pick a screen below or ask the business owner."
+msgstr ""
+
+#: src/Operator/Words.php:29
+msgid "This could not be loaded"
+msgstr ""
+
+#: src/Operator/Words.php:31
+msgid "Offline"
+msgstr ""
+
+#: src/Operator/Words.php:32
+msgid "You are offline. Packing ticks, deliveries and failed deliveries are saved on this device and sent when the connection returns. Changes to subscribers and the route order need a connection."
+msgstr ""
+
+#. translators: %d: number of changes.
+#: src/Operator/Words.php:34
+#, php-format
+msgid "Pending sync: %d"
+msgstr ""
+
+#: src/Operator/Words.php:35
+msgid "Pending sync"
+msgstr ""
+
+#. translators: %d: number of changes.
+#: src/Operator/Words.php:37
+#, php-format
+msgid "Changes synced: %d"
+msgstr ""
+
+#. translators: %d: number of changes.
+#: src/Operator/Words.php:39
+#, php-format
+msgid "Changes not synced because someone else changed the delivery: %d. Check the list."
+msgstr ""
+
+#: src/Operator/Words.php:41
+msgid "The latest state is shown. Check it and try again."
+msgstr ""
+
+#: src/Operator/Words.php:42
+msgid "That change was not saved"
+msgstr ""
+
+#: src/Operator/Words.php:43
+msgid "This needs a connection. Try again when you are back online."
+msgstr ""
+
+#: src/Operator/Words.php:44
+msgid "Saved on this device. It will sync when the connection returns."
+msgstr ""
+
+#: src/Operator/Words.php:45
+#: src/Setup/SetupPage.php:641
+msgid "Back"
+msgstr ""
+
+#: src/Operator/Words.php:50
+#: templates/print/document.php:24
+msgid "Print"
+msgstr ""
+
+#: src/Operator/Words.php:52
+#: src/Operator/Words.php:54
+msgid "Week"
+msgstr ""
+
+#: src/Operator/Words.php:55
+msgid "Previous"
+msgstr ""
+
+#: src/Operator/Words.php:56
+msgid "Next"
+msgstr ""
+
+#: src/Operator/Words.php:57
+msgid "All slots"
+msgstr ""
+
+#: src/Operator/Words.php:58
+msgid "No slot"
+msgstr ""
+
+#. translators: %d: number of meals.
+#: src/Operator/Words.php:60
+#: templates/print/prep-sheet.php:23
+#, php-format
+msgid "Meals: %d"
+msgstr ""
+
+#: src/Operator/Words.php:62
+msgid "To pack"
+msgstr ""
+
+#: src/Operator/Words.php:69
+msgid "No dish fits"
+msgstr ""
+
+#: src/Operator/Words.php:70
+msgid "Slot full"
+msgstr ""
+
+#: src/Operator/Words.php:71
+msgid "Kitchen full"
+msgstr ""
+
+#: src/Operator/Words.php:72
+msgid "Changed after the cut-off"
+msgstr ""
+
+#: src/Operator/Words.php:73
+msgid "Extra"
+msgstr ""
+
+#: src/Operator/Words.php:75
+#: src/Operator/Words.php:228
+msgid "Deliveries"
+msgstr ""
+
+#. translators: %d: number of deliveries.
+#: src/Operator/Words.php:77
+#, php-format
+msgid "Deliveries: %d"
+msgstr ""
+
+#. translators: 1: boxes packed, 2: boxes out, 3: boxes delivered, 4: boxes in all.
+#: src/Operator/Words.php:79
+#, php-format
+msgid "%1$d packed, %2$d out, %3$d delivered of %4$d"
+msgstr ""
+
+#. translators: %d: number of deliveries.
+#: src/Operator/Words.php:81
+#, php-format
+msgid "Failed: %d"
+msgstr ""
+
+#: src/Operator/Words.php:82
+msgid "Meals to cook"
+msgstr ""
+
+#: src/Operator/Words.php:83
+msgid "Nothing to cook for this day."
+msgstr ""
+
+#: src/Operator/Words.php:84
+#: src/Operator/Words.php:165
+msgid "No deliveries for this day."
+msgstr ""
+
+#: src/Operator/Words.php:85
+msgid "Payments"
+msgstr ""
+
+#. translators: %d: number of cycles.
+#: src/Operator/Words.php:87
+#, php-format
+msgid "Waiting for payment: %d"
+msgstr ""
+
+#. translators: %d: number of cycles.
+#: src/Operator/Words.php:89
+#, php-format
+msgid "Overdue: %d"
+msgstr ""
+
+#: src/Operator/Words.php:90
+msgid "Amount due"
+msgstr ""
+
+#. translators: %d: number of subscribers.
+#: src/Operator/Words.php:93
+#, php-format
+msgid "New today: %d"
+msgstr ""
+
+#. translators: %d: number of subscribers.
+#: src/Operator/Words.php:95
+#, php-format
+msgid "Cancelled today: %d"
+msgstr ""
+
+#: src/Operator/Words.php:96
+msgid "Alerts"
+msgstr ""
+
+#. translators: %d: number of deliveries.
+#: src/Operator/Words.php:98
+#, php-format
+msgid "Deliveries where no dish fits the preferences: %d"
+msgstr ""
+
+#. translators: %d: number of deliveries.
+#: src/Operator/Words.php:100
+#, php-format
+msgid "Deliveries flagged kitchen full: %d"
+msgstr ""
+
+#. translators: %d: number of deliveries.
+#: src/Operator/Words.php:102
+#, php-format
+msgid "Deliveries flagged slot full: %d"
+msgstr ""
+
+#. translators: %d: number of cycles.
+#: src/Operator/Words.php:104
+#, php-format
+msgid "Cycle payments overdue: %d"
+msgstr ""
+
+#: src/Operator/Words.php:105
+msgid "A day is not closed yet"
+msgstr ""
+
+#: src/Operator/Words.php:106
+msgid "This day is closed"
+msgstr ""
+
+#: src/Operator/Words.php:107
+msgid "Open"
+msgstr ""
+
+#: src/Operator/Words.php:110
+#: templates/print/prep-sheet.php:31
+msgid "Qty"
+msgstr ""
+
+#. translators: 1: number of boxes, 2: food preference, e.g. "No nuts".
+#: src/Operator/Words.php:112
+#, php-format
+msgid "of which %1$d %2$s"
+msgstr ""
+
+#. translators: %s: date and time.
+#: src/Operator/Words.php:114
+#, php-format
+msgid "Frozen at the cut-off: %s"
+msgstr ""
+
+#: src/Operator/Words.php:115
+msgid "Live totals: the cut-off has not passed yet."
+msgstr ""
+
+#. translators: %d: number of meals.
+#: src/Operator/Words.php:117
+#, php-format
+msgid "At the cut-off: %d"
+msgstr ""
+
+#. translators: %s: change, e.g. "+3".
+#: src/Operator/Words.php:119
+#, php-format
+msgid "Since the cut-off: %s"
+msgstr ""
+
+#: src/Operator/Words.php:120
+msgid "Week totals"
+msgstr ""
+
+#: src/Operator/Words.php:121
+#: templates/print/prep-sheet.php:17
+msgid "Nothing to cook for these days."
+msgstr ""
+
+#: src/Operator/Words.php:122
+msgid "Print prep sheet"
+msgstr ""
+
+#. translators: 1: boxes packed, 2: boxes in all.
+#: src/Operator/Words.php:125
+#, php-format
+msgid "%1$d of %2$d packed"
+msgstr ""
+
+#: src/Operator/Words.php:127
+msgid "Not packed"
+msgstr ""
+
+#: src/Operator/Words.php:128
+msgid "Print bag slips"
+msgstr ""
+
+#: src/Operator/Words.php:129
+msgid "Print slip"
+msgstr ""
+
+#: src/Operator/Words.php:130
+msgid "No boxes for this slot."
+msgstr ""
+
+#: src/Operator/Words.php:131
+#: src/Woo/PlanCart.php:155
+msgid "Preferences"
+msgstr ""
+
+#: src/Operator/Words.php:132
+msgid "Note"
+msgstr ""
+
+#. translators: %d: stop number.
+#: src/Operator/Words.php:135
+#, php-format
+msgid "Stop %d"
+msgstr ""
+
+#: src/Operator/Words.php:136
+msgid "Call"
+msgstr ""
+
+#: src/Operator/Words.php:137
+msgid "Navigate"
+msgstr ""
+
+#: src/Operator/Words.php:139
+msgid "Take out every packed box"
+msgstr ""
+
+#: src/Operator/Words.php:141
+#: src/Operator/Words.php:230
+msgid "Failed"
+msgstr ""
+
+#. translators: %s: amount.
+#: src/Operator/Words.php:143
+#, php-format
+msgid "Collect %s in cash"
+msgstr ""
+
+#. translators: %s: amount.
+#: src/Operator/Words.php:145
+#, php-format
+msgid "Cash collected: %s"
+msgstr ""
+
+#: src/Operator/Words.php:146
+#: src/Privacy/Privacy.php:164
+msgid "Cash collected"
+msgstr ""
+
+#: src/Operator/Words.php:147
+msgid "Confirm delivered"
+msgstr ""
+
+#: src/Operator/Words.php:148
+msgid "Confirm failed"
+msgstr ""
+
+#: src/Operator/Words.php:149
+msgid "Why did it fail?"
+msgstr ""
+
+#: src/Operator/Words.php:150
+msgid "Nobody home"
+msgstr ""
+
+#: src/Operator/Words.php:151
+msgid "Wrong address"
+msgstr ""
+
+#: src/Operator/Words.php:152
+msgid "Refused"
+msgstr ""
+
+#. translators: %s: customer name.
+#: src/Operator/Words.php:156
+#, php-format
+msgid "Delivered: %s"
+msgstr ""
+
+#. translators: %s: customer name.
+#: src/Operator/Words.php:158
+#, php-format
+msgid "Marked failed: %s"
+msgstr ""
+
+#. translators: %s: customer name.
+#: src/Operator/Words.php:160
+#, php-format
+msgid "Saved: %s"
+msgstr ""
+
+#: src/Operator/Words.php:161
+msgid "Move up"
+msgstr ""
+
+#: src/Operator/Words.php:162
+msgid "Move down"
+msgstr ""
+
+#: src/Operator/Words.php:163
+msgid "Route order saved"
+msgstr ""
+
+#: src/Operator/Words.php:164
+msgid "Saving the route order needs a connection."
+msgstr ""
+
+#: src/Operator/Words.php:166
+msgid "Name, email, phone or postcode"
+msgstr ""
+
+#: src/Operator/Words.php:167
+msgid "Every state"
+msgstr ""
+
+#: src/Operator/Words.php:168
+msgid "No subscribers match."
+msgstr ""
+
+#. translators: 1: page number, 2: number of pages.
+#: src/Operator/Words.php:170
+#, php-format
+msgid "Page %1$d of %2$d"
+msgstr ""
+
+#. translators: %d: subscription number.
+#: src/Operator/Words.php:172
+#, php-format
+msgid "Subscriber #%d"
+msgstr ""
+
+#. translators: %s: plan name.
+#: src/Operator/Words.php:175
+#, php-format
+msgid "From the next cycle: %s"
+msgstr ""
+
+#: src/Operator/Words.php:176
+msgid "Slot"
+msgstr ""
+
+#: src/Operator/Words.php:177
+msgid "Zone"
+msgstr ""
+
+#: src/Operator/Words.php:178
+msgid "Address"
+msgstr ""
+
+#. translators: 1: first day, 2: last day.
+#: src/Operator/Words.php:180
+#, php-format
+msgid "Paused %1$s – %2$s"
+msgstr ""
+
+#: src/Operator/Words.php:181
+msgid "Credit"
+msgstr ""
+
+#. translators: %s: amount.
+#: src/Operator/Words.php:183
+#: assets/storefront/storefront-Co00Bns5.js:1
+#, php-format,js-format
+msgid "Payment due: %s"
+msgstr ""
+
+#: src/Operator/Words.php:184
+#: assets/storefront/storefront-Co00Bns5.js:1
+msgid "Upcoming deliveries"
+msgstr ""
+
+#: src/Operator/Words.php:185
+msgid "No deliveries written yet. Deliveries are written once a cycle is paid."
+msgstr ""
+
+#: src/Operator/Words.php:186
+msgid "Cycles"
+msgstr ""
+
+#. translators: 1: cycle number, 2: first day, 3: last day.
+#: src/Operator/Words.php:188
+#, php-format
+msgid "Cycle %1$d: %2$s – %3$s"
+msgstr ""
+
+#. translators: %s: order number.
+#: src/Operator/Words.php:190
+#, php-format
+msgid "Order #%s"
+msgstr ""
+
+#: src/Operator/Words.php:191
+#: src/Privacy/Privacy.php:129
+msgid "Skips and pauses"
+msgstr ""
+
+#: src/Operator/Words.php:192
+#: assets/storefront/storefront-Co00Bns5.js:1
+msgid "Skip"
+msgstr ""
+
+#: src/Operator/Words.php:193
+#: src/Operator/Words.php:202
+#: assets/storefront/storefront-Co00Bns5.js:1
+msgid "Pause"
+msgstr ""
+
+#: src/Operator/Words.php:194
+msgid "History"
+msgstr ""
+
+#: src/Operator/Words.php:195
+msgid "No changes yet."
+msgstr ""
+
+#: src/Operator/Words.php:196
+msgid "Staff note"
+msgstr ""
+
+#: src/Operator/Words.php:197
+msgid "Shown to staff only."
+msgstr ""
+
+#: src/Operator/Words.php:198
+msgid "Note saved"
+msgstr ""
+
+#: src/Operator/Words.php:199
+msgid "Change on the customer’s behalf"
+msgstr ""
+
+#: src/Operator/Words.php:200
+msgid "Skip a day"
+msgstr ""
+
+#: src/Operator/Words.php:201
+msgid "Undo a skip"
+msgstr ""
+
+#: src/Operator/Words.php:203
+#: assets/storefront/storefront-Co00Bns5.js:1
+msgid "Resume"
+msgstr ""
+
+#: src/Operator/Words.php:204
+msgid "Cancel subscription"
+msgstr ""
+
+#: src/Operator/Words.php:205
+msgid "Mark paid"
+msgstr ""
+
+#: src/Operator/Words.php:207
+msgid "From"
+msgstr ""
+
+#: src/Operator/Words.php:208
+msgid "Until"
+msgstr ""
+
+#: src/Operator/Words.php:210
+msgid "No reason given"
+msgstr ""
+
+#: src/Operator/Words.php:211
+msgid "Add even though the day is full"
+msgstr ""
+
+#: src/Operator/Words.php:212
+msgid "Change saved"
+msgstr ""
+
+#: src/Operator/Words.php:213
+msgid "Note for the order (optional)"
+msgstr ""
+
+#: src/Operator/Words.php:214
+msgid "Customer"
+msgstr ""
+
+#: src/Operator/Words.php:215
+#: src/Privacy/Privacy.php:203
+msgid "Email"
+msgstr ""
+
+#: src/Operator/Words.php:216
+#: src/Privacy/Privacy.php:126
+msgid "Phone"
+msgstr ""
+
+#: src/Operator/Words.php:217
+msgid "Pending"
+msgstr ""
+
+#. translators: %s: date.
+#: src/Operator/Words.php:226
+#, php-format
+msgid "%s is closed"
+msgstr ""
+
+#: src/Operator/Words.php:227
+msgid "Day close report"
+msgstr ""
+
+#: src/Operator/Words.php:231
+msgid "Still open"
+msgstr ""
+
+#: src/Operator/Words.php:233
+msgid "Cash by person"
+msgstr ""
+
+#: src/Operator/Words.php:234
+msgid "Expected"
+msgstr ""
+
+#: src/Operator/Words.php:235
+msgid "Recorded"
+msgstr ""
+
+#: src/Operator/Words.php:236
+msgid "Counted"
+msgstr ""
+
+#: src/Operator/Words.php:237
+msgid "Difference"
+msgstr ""
+
+#: src/Operator/Words.php:238
+msgid "Cash balances for every person."
+msgstr ""
+
+#: src/Operator/Words.php:239
+msgid "Cash does not balance yet."
+msgstr ""
+
+#. translators: %d: number of deliveries.
+#: src/Operator/Words.php:241
+#, php-format
+msgid "Delivered with no cash recorded: %d"
+msgstr ""
+
+#: src/Operator/Words.php:242
+msgid "No cash on delivery this day."
+msgstr ""
+
+#: src/Operator/Words.php:243
+msgid "Person"
+msgstr ""
+
+#. translators: 1: number of payments, 2: amount.
+#: src/Operator/Words.php:245
+#, php-format
+msgid "Cycle payments received: %1$d (%2$s)"
+msgstr ""
+
+#. translators: 1: number of cycles, 2: amount, 3: number overdue.
+#: src/Operator/Words.php:247
+#, php-format
+msgid "Outstanding now: %1$d (%2$s), overdue %3$d"
+msgstr ""
+
+#: src/Operator/Words.php:248
+msgid "Before closing"
+msgstr ""
+
+#. translators: %d: number of deliveries.
+#: src/Operator/Words.php:250
+#, php-format
+msgid "Deliveries still open: %d"
+msgstr ""
+
+#. translators: %d: number of deliveries.
+#: src/Operator/Words.php:252
+#, php-format
+msgid "Failed deliveries: %d"
+msgstr ""
+
+#. translators: %d: number of deliveries.
+#: src/Operator/Words.php:254
+#, php-format
+msgid "Deliveries with no cash recorded: %d"
+msgstr ""
+
+#. translators: %d: number of deliveries.
+#: src/Operator/Words.php:256
+#, php-format
+msgid "Cash deliveries still out: %d"
+msgstr ""
+
+#. translators: %d: number of people.
+#: src/Operator/Words.php:258
+#, php-format
+msgid "People whose counted cash differs: %d"
+msgstr ""
+
+#. translators: %s: date.
+#: src/Operator/Words.php:260
+#, php-format
+msgid "Note from %s"
+msgstr ""
+
+#: src/Operator/Words.php:261
+msgid "Note for tomorrow"
+msgstr ""
+
+#: src/Operator/Words.php:262
+msgid "Shown when the next day is closed."
+msgstr ""
+
+#: src/Operator/Words.php:263
+msgid "Close the day"
+msgstr ""
+
+#: src/Operator/Words.php:264
+msgid "Day closed"
+msgstr ""
+
+#: src/Operator/Words.php:265
+msgid "Reason for reopening"
+msgstr ""
+
+#: src/Operator/Words.php:266
+msgid "Saved in the audit log."
+msgstr ""
+
+#: src/Operator/Words.php:267
+msgid "Reopen the day"
+msgstr ""
+
+#: src/Operator/Words.php:268
+msgid "Day reopened"
+msgstr ""
+
+#: src/Operator/Words.php:269
+msgid "Closing the day needs a connection."
+msgstr ""
+
+#. translators: %s: user name and role.
+#: src/Operator/Words.php:272
+#, php-format
+msgid "Signed in as %s"
+msgstr ""
+
+#: src/Operator/Words.php:273
+msgid "Menu planner and settings"
+msgstr ""
+
+#: src/Operator/Words.php:274
+msgid "Plans, menus, kitchen days, zones and slots are set up in wp-admin."
+msgstr ""
+
+#: src/Operator/Words.php:275
+msgid "Business settings"
+msgstr ""
+
+#: src/Operator/Words.php:276
+msgid "Sign out"
+msgstr ""
+
+#. translators: %d: number of changes.
+#: src/Operator/Words.php:278
+#, php-format
+msgid "Changes waiting to sync: %d. Signing out deletes them from this device."
+msgstr ""
+
+#. translators: %s: version number.
+#: src/Operator/Words.php:280
+#, php-format
+msgid "Version %s"
+msgstr ""
+
+#: src/Printing/PrintPage.php:75
+msgid "You do not have permission to print this."
+msgstr ""
+
+#: src/Printing/PrintPage.php:128
+msgid "Prep sheet"
+msgstr ""
+
+#: src/Printing/PrintPage.php:176
+msgid "Bag slips"
+msgstr ""
+
+#: src/Privacy/PolicyText.php:33
+msgid "Suggested text. Change it to match how your business makes and delivers meals."
+msgstr ""
+
+#: src/Privacy/PolicyText.php:34
+msgid "Suggested text:"
+msgstr ""
+
+#: src/Privacy/PolicyText.php:35
+msgid "When you subscribe to a meal plan, we keep the plan, your delivery address and phone number, the delivery time you chose, the meals you pick for each day, any days you skip or weeks you pause, and, if you cancel, the reason you chose. Each billing period is a normal order in our shop, which you pay; we never store your card details."
+msgstr ""
+
+#: src/Privacy/PolicyText.php:36
+msgid "You can choose food preferences from our list (for example \"No nuts\"), so we never send you a dish that does not suit them. We do not ask for or keep health information."
+msgstr ""
+
+#: src/Privacy/PolicyText.php:37
+msgid "We email you about your plan: when it starts, when a new menu is out, when your week is locked, when a payment is due, and when it is paused, resumed or cancelled. We keep a short record of these emails (which email, when, and a shortened form of your address) to avoid sending them twice; it is deleted automatically after a while."
+msgstr ""
+
+#: src/Privacy/PolicyText.php:38
+msgid "Our kitchen sees the meals and food preferences for each day. Our packers and drivers see your name, phone number, address and delivery notes for the day of delivery so they can reach you. If a driver taps \"Open in maps\" or \"Call\", your address or number is opened in the app on their own device. For cash on delivery we record the cash collected and who collected it, to balance the day's takings."
+msgstr ""
+
+#: src/Privacy/PolicyText.php:39
+msgid "You can ask for a copy of the data we hold about you, or ask us to erase it. When we erase it, your address, phone number and food preferences are removed from past deliveries and from plans that have ended, together with the record of emails we sent you. A plan that is still running keeps them until it ends. The dates, meal counts and amounts stay, without your details, so our kitchen and takings records stay correct. Orders and invoices are kept as the law requires."
+msgstr ""
+
+#: src/Privacy/Privacy.php:70
+#: src/Privacy/Privacy.php:156
+msgid "Meal plan deliveries"
+msgstr ""
+
+#: src/Privacy/Privacy.php:74
+#: src/Privacy/Privacy.php:199
+msgid "Meal plan emails"
+msgstr ""
+
+#: src/Privacy/Privacy.php:89
+msgid "Meal plans, deliveries and emails"
+msgstr ""
+
+#: src/Privacy/Privacy.php:118
+msgid "Your meal plans, where and when they are delivered, your food preferences, skips and pauses."
+msgstr ""
+
+#: src/Privacy/Privacy.php:123
+#: src/Privacy/Privacy.php:161
+msgid "State"
+msgstr ""
+
+#: src/Privacy/Privacy.php:124
+msgid "Started on"
+msgstr ""
+
+#: src/Privacy/Privacy.php:125
+#: src/Privacy/Privacy.php:163
+msgid "Delivery address"
+msgstr ""
+
+#: src/Privacy/Privacy.php:127
+#: src/Woo/PlanCart.php:147
+#: assets/storefront/storefront-Co00Bns5.js:1
+msgid "Delivery time"
+msgstr ""
+
+#: src/Privacy/Privacy.php:130
+msgid "Cancellation reason"
+msgstr ""
+
+#: src/Privacy/Privacy.php:160
+msgid "Date"
+msgstr ""
+
+#: src/Privacy/Privacy.php:204
+msgid "Sent to"
+msgstr ""
+
+#: src/Privacy/Privacy.php:205
+msgid "Result"
+msgstr ""
+
+#: src/Privacy/Privacy.php:206
+msgid "When"
+msgstr ""
+
+#: src/Privacy/Privacy.php:269
+msgid "A meal plan that is still running keeps its delivery address, phone and food preferences until it ends, so its meals can be made and delivered. Cancel it first to erase them."
+msgstr ""
+
+#: src/Privacy/Privacy.php:272
+msgid "The dates, states, meal counts and money of each plan and delivery were kept without personal data, so kitchen totals and the day close stay correct. Orders are handled by WooCommerce."
+msgstr ""
+
+#. translators: 1: required PHP version, 2: running PHP version.
+#: src/Requirements.php:34
+#, php-format
+msgid "LogicWeft Meals needs PHP %1$s or later; this site runs %2$s."
+msgstr ""
+
+#. translators: 1: required WordPress version, 2: running WordPress version.
+#: src/Requirements.php:38
+#, php-format
+msgid "LogicWeft Meals needs WordPress %1$s or later; this site runs %2$s."
+msgstr ""
+
+#: src/Requirements.php:41
+msgid "LogicWeft Meals needs WooCommerce. Install and activate WooCommerce."
+msgstr ""
+
+#. translators: 1: required WooCommerce version, 2: running WooCommerce version.
+#: src/Requirements.php:44
+#, php-format
+msgid "LogicWeft Meals needs WooCommerce %1$s or later; this site runs %2$s."
+msgstr ""
+
+#. translators: %d: number of deliveries
+#: src/Rest/AdminKitchenDaysController.php:146
+#, php-format
+msgid "%d delivery is planned that day. Close it anyway?"
+msgid_plural "%d deliveries are planned that day. Close it anyway?"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/Rest/AdminMenusController.php:214
+msgid "This week already has a menu. The latest version is shown."
+msgstr ""
+
+#: src/Rest/AdminMenusController.php:271
+msgid "That week has no menu to copy."
+msgstr ""
+
+#: src/Rest/AdminMenusController.php:297
+msgid "Add at least one included dish on every delivery day before you publish."
+msgstr ""
+
+#: src/Rest/AdminResponses.php:47
+msgid "Someone else changed this. The latest version is shown."
+msgstr ""
+
+#: src/Rest/AdminResponses.php:64
+msgid "Check the highlighted fields."
+msgstr ""
+
+#: src/Rest/AdminResponses.php:76
+msgid "That item no longer exists."
+msgstr ""
+
+#: src/Rest/AdminSlotsController.php:201
+msgid "Subscribers use this slot. Turn it off instead, so no new customer can choose it."
+msgstr ""
+
+#: src/Rest/AdminZonesController.php:195
+msgid "Subscribers are in this zone. Turn it off instead, so no new customer is matched to it."
+msgstr ""
+
+#: src/Rest/OpsDayCloseController.php:175
+#: src/Rest/OpsErrors.php:74
+msgid "Pick a valid date."
+msgstr ""
+
+#: src/Rest/OpsDayCloseController.php:176
+msgid "A day cannot be closed before it starts."
+msgstr ""
+
+#: src/Rest/OpsDayCloseController.php:177
+msgid "This day is already closed."
+msgstr ""
+
+#: src/Rest/OpsDayCloseController.php:178
+msgid "This day is not closed."
+msgstr ""
+
+#: src/Rest/OpsDayCloseController.php:179
+msgid "Say why the day is being reopened."
+msgstr ""
+
+#: src/Rest/OpsDayCloseController.php:180
+msgid "Resolve the items under “Before closing” first."
+msgstr ""
+
+#: src/Rest/OpsDeliveriesController.php:214
+msgid "The delivery cannot move to that state from here."
+msgstr ""
+
+#: src/Rest/OpsDeliveriesController.php:282
+msgid "That code is not a bag slip from this kitchen."
+msgstr ""
+
+#: src/Rest/OpsErrors.php:37
+msgid "That delivery was not found."
+msgstr ""
+
+#: src/Rest/OpsErrors.php:38
+msgid "Someone else changed this delivery. Check it and try again."
+msgstr ""
+
+#: src/Rest/OpsErrors.php:39
+msgid "The delivery cannot move to that state from where it is now."
+msgstr ""
+
+#: src/Rest/OpsErrors.php:40
+msgid "Your role cannot make that change."
+msgstr ""
+
+#: src/Rest/OpsErrors.php:41
+msgid "This delivery cannot be marked delivered yet."
+msgstr ""
+
+#: src/Rest/OpsErrors.php:42
+msgid "Enter the cash collected for this delivery."
+msgstr ""
+
+#: src/Rest/OpsErrors.php:45
+msgid "Say why the delivery failed."
+msgstr ""
+
+#: src/Rest/OpsErrors.php:52
+msgid "The route lists a delivery that is not a stop on that day."
+msgstr ""
+
+#: src/Rest/OpsErrors.php:57
+msgid "That change was not saved."
+msgstr ""
+
+#: src/Rest/OpsFeedController.php:39
+msgid "Sequence number the app already has."
+msgstr ""
+
+#: src/Rest/OpsFeedController.php:40
+msgid "Only these event types."
+msgstr ""
+
+#: src/Rest/OpsSubscribersController.php:219
+#: src/Subscriptions/StaffActions.php:79
+msgid "Unknown change."
+msgstr ""
+
+#: src/Rest/Permissions.php:38
+#: src/Rest/Permissions.php:55
+#: src/Subscriptions/ServiceError.php:75
+msgid "You do not have permission to do that."
+msgstr ""
+
+#: src/Rest/Permissions.php:70
+msgid "Sign in to manage your meal plan."
+msgstr ""
+
+#: src/Rest/Permissions.php:85
+msgid "Your session expired. Reload the page and try again."
+msgstr ""
+
+#: src/Rest/PublicController.php:214
+#: src/Subscriptions/ServiceError.php:82
+msgid "That meal plan was not found."
+msgstr ""
+
+#: src/Rest/PublicController.php:297
+msgid "Choose a start date."
+msgstr ""
+
+#: src/Rest/PublicMeController.php:241
+msgid "Choose a week."
+msgstr ""
+
+#: src/Rest/PublicMeController.php:248
+msgid "A day is missing its date."
+msgstr ""
+
+#: src/Rest/PublicMeController.php:416
+#: src/Subscriptions/StaffActions.php:97
+msgid "Choose a date."
+msgstr ""
+
+#: src/Rest/PublicRateLimit.php:39
+msgid "Too many attempts. Wait a few minutes and try again."
+msgstr ""
+
+#: src/Selections/Picks.php:89
+msgid "This plan has a fixed menu: there is nothing to pick."
+msgstr ""
+
+#: src/Selections/Picks.php:94
+#: assets/storefront/storefront-Co00Bns5.js:1
+msgid "This week's menu is not out yet."
+msgstr ""
+
+#: src/Selections/Picks.php:106
+#: src/Subscriptions/SubscriptionService.php:799
+msgid "That is not one of your delivery days."
+msgstr ""
+
+#: src/Selections/Picks.php:119
+msgid "That meal is not on the menu for that day."
+msgstr ""
+
+#. translators: 1: number of meals, 2: weekday and date.
+#: src/Selections/Picks.php:134
+#, php-format
+msgid "Pick %1$d meal for %2$s."
+msgid_plural "Pick %1$d meals for %2$s."
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/Selections/Picks.php:144
+msgid "That extra is not on the menu for that day."
+msgstr ""
+
+#: src/Selections/Picks.php:156
+msgid "That day is not part of an open billing period."
+msgstr ""
+
+#: src/Selections/Picks.php:188
+msgid "Paid extras can no longer be taken off."
+msgstr ""
+
+#: src/Selections/Picks.php:193
+msgid "The extras for this week are paid and can no longer change."
+msgstr ""
+
+#: src/Settings/Settings.php:87
+msgid "General"
+msgstr ""
+
+#: src/Settings/Settings.php:89
+#: assets/storefront/storefront-Co00Bns5.js:1
+msgid "Billing"
+msgstr ""
+
+#: src/Settings/Settings.php:91
+#: src/Setup/SetupPage.php:110
+msgid "Delivery"
+msgstr ""
+
+#: src/Settings/Settings.php:92
+msgid "Emails"
+msgstr ""
+
+#: src/Settings/Settings.php:93
+msgid "Operator App"
+msgstr ""
+
+#: src/Setup/Presets.php:28
+msgid "Meal prep company"
+msgstr ""
+
+#: src/Setup/Presets.php:28
+msgid "A weekly plan of 5 meals, delivered Monday and Thursday evenings; customers choose from the week's menu until 2 days before."
+msgstr ""
+
+#: src/Setup/Presets.php:29
+msgid "A monthly lunch tiffin, one meal a day Monday to Saturday from a set menu; skip a day until 8 pm the day before; cash on delivery."
+msgstr ""
+
+#: src/Setup/Presets.php:30
+msgid "A weekly plan of 3 meals a day, delivered Monday to Friday mornings; customers choose until 2 days before, the chef fills the rest."
+msgstr ""
+
+#: src/Setup/Presets.php:31
+msgid "Another kind of business"
+msgstr ""
+
+#: src/Setup/Presets.php:31
+msgid "A weekly plan of 2 meals a day, Monday to Friday at lunchtime; customers choose until 2 days before."
+msgstr ""
+
+#: src/Setup/Presets.php:50
+#: src/Setup/Presets.php:107
+msgid "No nuts"
+msgstr ""
+
+#: src/Setup/Presets.php:50
+msgid "No pork"
+msgstr ""
+
+#: src/Setup/Presets.php:50
+msgid "No beef"
+msgstr ""
+
+#: src/Setup/Presets.php:50
+#: src/Setup/Presets.php:107
+msgid "No dairy"
+msgstr ""
+
+#: src/Setup/Presets.php:65
+msgid "Evening 17:00–20:00"
+msgstr ""
+
+#: src/Setup/Presets.php:79
+msgid "No onion or garlic"
+msgstr ""
+
+#: src/Setup/Presets.php:79
+msgid "No egg"
+msgstr ""
+
+#: src/Setup/Presets.php:79
+msgid "Less spicy"
+msgstr ""
+
+#: src/Setup/Presets.php:94
+msgid "Lunch 12:00–13:30"
+msgstr ""
+
+#: src/Setup/Presets.php:107
+msgid "No fish"
+msgstr ""
+
+#: src/Setup/Presets.php:122
+msgid "Morning 07:00–09:00"
+msgstr ""
+
+#: src/Setup/Presets.php:150
+msgid "Lunch 12:00–14:00"
+msgstr ""
+
+#: src/Setup/Presets.php:166
+msgid "Weekly meal prep, 10 meals"
+msgstr ""
+
+#: src/Setup/Presets.php:167
+msgid "Monthly lunch tiffin"
+msgstr ""
+
+#: src/Setup/Presets.php:168
+msgid "Balanced week, 3 meals a day"
+msgstr ""
+
+#: src/Setup/Presets.php:169
+msgid "Weekly lunch plan"
+msgstr ""
+
+#: src/Setup/SetupPage.php:50
+#: src/Setup/SetupPage.php:202
+#: src/Setup/SetupPage.php:276
+msgid "Set up meal plans"
+msgstr ""
+
+#: src/Setup/SetupPage.php:50
+msgid "Set up"
+msgstr ""
+
+#: src/Setup/SetupPage.php:108
+#: src/Setup/SetupPage.php:345
+msgid "Your business"
+msgstr ""
+
+#: src/Setup/SetupPage.php:109
+msgid "First meal plan"
+msgstr ""
+
+#: src/Setup/SetupPage.php:111
+msgid "Staff"
+msgstr ""
+
+#: src/Setup/SetupPage.php:112
+msgid "Demo"
+msgstr ""
+
+#: src/Setup/SetupPage.php:113
+msgid "Finish"
+msgstr ""
+
+#: src/Setup/SetupPage.php:137
+msgid "You are not allowed to set up meal plans."
+msgstr ""
+
+#: src/Setup/SetupPage.php:150
+#: src/Setup/SetupPage.php:668
+msgid "That step does not exist."
+msgstr ""
+
+#: src/Setup/SetupPage.php:158
+msgid "The demo could not be loaded, and nothing of it was kept. Try again."
+msgstr ""
+
+#: src/Setup/SetupPage.php:158
+msgid "That could not be saved. Try again."
+msgstr ""
+
+#: src/Setup/SetupPage.php:161
+msgid "Meal plans are set up."
+msgstr ""
+
+#: src/Setup/SetupPage.php:166
+msgid "Step skipped. You can come back to it any time."
+msgstr ""
+
+#: src/Setup/SetupPage.php:167
+msgid "Demo removed."
+msgstr ""
+
+#: src/Setup/SetupPage.php:168
+msgid "Demo loaded: a plan, its meals and menus, and subscribers with this week's deliveries at every stage. Open the Operator App to try it."
+msgstr ""
+
+#: src/Setup/SetupPage.php:169
+msgid "Saved."
+msgstr ""
+
+#: src/Setup/SetupPage.php:203
+msgid "Under 10 minutes. You can change everything later under Meals and in its settings."
+msgstr ""
+
+#: src/Setup/SetupPage.php:205
+msgid "Setup steps"
+msgstr ""
+
+#: src/Setup/SetupPage.php:276
+msgid "Meal plan setup"
+msgstr ""
+
+#: src/Setup/SetupPage.php:278
+msgid "Choose your kind of business, a first plan and where you deliver, or try everything with a demo first."
+msgstr ""
+
+#: src/Setup/SetupPage.php:282
+msgid "The demo is loaded. Remove it before you take real subscriptions."
+msgstr ""
+
+#: src/Setup/SetupPage.php:288
+msgid "Review setup"
+msgstr ""
+
+#: src/Setup/SetupPage.php:288
+msgid "Start setup"
+msgstr ""
+
+#: src/Setup/SetupPage.php:300
+msgid "WooCommerce version"
+msgstr ""
+
+#: src/Setup/SetupPage.php:301
+msgid "WordPress version"
+msgstr ""
+
+#: src/Setup/SetupPage.php:302
+msgid "PHP version"
+msgstr ""
+
+#: src/Setup/SetupPage.php:303
+msgid "Order storage"
+msgstr ""
+
+#: src/Setup/SetupPage.php:304
+msgid "Checkout page"
+msgstr ""
+
+#: src/Setup/SetupPage.php:305
+msgid "Theme"
+msgstr ""
+
+#: src/Setup/SetupPage.php:306
+msgid "Pretty permalinks"
+msgstr ""
+
+#: src/Setup/SetupPage.php:307
+msgid "Store visible to visitors"
+msgstr ""
+
+#: src/Setup/SetupPage.php:308
+msgid "A meal plan with its rules"
+msgstr ""
+
+#: src/Setup/SetupPage.php:309
+msgid "A published menu for each plan in the next four weeks"
+msgstr ""
+
+#: src/Setup/SetupPage.php:310
+msgid "A delivery zone"
+msgstr ""
+
+#: src/Setup/SetupPage.php:311
+msgid "A delivery slot"
+msgstr ""
+
+#: src/Setup/SetupPage.php:314
+msgid "WordPress posts"
+msgstr ""
+
+#: src/Setup/SetupPage.php:315
+msgid "High-performance order storage"
+msgstr ""
+
+#: src/Setup/SetupPage.php:316
+msgid "Block"
+msgstr ""
+
+#: src/Setup/SetupPage.php:317
+msgid "Classic"
+msgstr ""
+
+#: src/Setup/SetupPage.php:320
+#: src/Setup/SetupPage.php:387
+msgid "Site checks"
+msgstr ""
+
+#: src/Setup/SetupPage.php:327
+msgid "Ready"
+msgstr ""
+
+#: src/Setup/SetupPage.php:329
+msgid "Not yet"
+msgstr ""
+
+#: src/Setup/SetupPage.php:329
+msgid "Needs attention"
+msgstr ""
+
+#: src/Setup/SetupPage.php:347
+msgid "What kind of business is it?"
+msgstr ""
+
+#: src/Setup/SetupPage.php:362
+msgid "Use the starting values for this kind of business (cut-offs, default meals, food preferences, the first plan and delivery slot)"
+msgstr ""
+
+#: src/Setup/SetupPage.php:370
+msgid "Choose it before you plan menus: each week's menu starts on this day."
+msgstr ""
+
+#: src/Setup/SetupPage.php:371
+msgid "Meals the kitchen makes per day"
+msgstr ""
+
+#: src/Setup/SetupPage.php:375
+msgid "Cut-offs and deliveries follow your site's time zone:"
+msgstr ""
+
+#: src/Setup/SetupPage.php:378
+msgid "Change it in Settings → General"
+msgstr ""
+
+#: src/Setup/SetupPage.php:382
+msgid "Prices are in your store's currency:"
+msgstr ""
+
+#: src/Setup/SetupPage.php:385
+msgid "Change it in WooCommerce settings"
+msgstr ""
+
+#: src/Setup/SetupPage.php:397
+msgid "Your first meal plan"
+msgstr ""
+
+#: src/Setup/SetupPage.php:398
+msgid "Plans you have:"
+msgstr ""
+
+#: src/Setup/SetupPage.php:399
+msgid "A plan is a product customers subscribe to. Each billing cycle is a normal WooCommerce order they pay. You can change the plan, and add more, under Meals → Plans."
+msgstr ""
+
+#: src/Setup/SetupPage.php:400
+msgid "a set menu"
+msgstr ""
+
+#: src/Setup/SetupPage.php:400
+msgid "customers choose from the menu"
+msgstr ""
+
+#: src/Setup/SetupPage.php:401
+msgid "monthly"
+msgstr ""
+
+#: src/Setup/SetupPage.php:401
+msgid "weekly"
+msgstr ""
+
+#. translators: 1: weekly or monthly, 2: how meals are chosen.
+#: src/Setup/SetupPage.php:403
+#, php-format
+msgid "Starting values: billed %1$s; %2$s."
+msgstr ""
+
+#: src/Setup/SetupPage.php:404
+msgid "Create this plan"
+msgstr ""
+
+#: src/Setup/SetupPage.php:407
+msgid "Price of one billing cycle"
+msgstr ""
+
+#: src/Setup/SetupPage.php:407
+msgid "Delivery fees come from the delivery zone, per delivery."
+msgstr ""
+
+#: src/Setup/SetupPage.php:415
+msgid "Next, plan its menu under Meals → Menu planner: add your meals as Meal products first."
+msgstr ""
+
+#: src/Setup/SetupPage.php:424
+msgid "Where and when do you deliver?"
+msgstr ""
+
+#: src/Setup/SetupPage.php:425
+msgid "Delivery zones you have:"
+msgstr ""
+
+#: src/Setup/SetupPage.php:426
+msgid "Delivery slots you have:"
+msgstr ""
+
+#: src/Setup/SetupPage.php:427
+msgid "Customers can subscribe only inside a delivery zone. Add a zone here, or leave the postcodes empty to add none."
+msgstr ""
+
+#: src/Setup/SetupPage.php:433
+msgid "One per line, as in WooCommerce shipping zones: BS1 4DJ, a wildcard like BS1*, or a range like 560001...560099."
+msgstr ""
+
+#: src/Setup/SetupPage.php:435
+msgid "Charged on each cycle's order for the deliveries in it. 0 means free delivery."
+msgstr ""
+
+#: src/Setup/SetupPage.php:437
+msgid "Delivery slot"
+msgstr ""
+
+#: src/Setup/SetupPage.php:438
+msgid "Add this delivery slot"
+msgstr ""
+
+#: src/Setup/SetupPage.php:444
+msgid "Slot days"
+msgstr ""
+
+#: src/Setup/SetupPage.php:449
+msgid "Deliveries per slot"
+msgstr ""
+
+#: src/Setup/SetupPage.php:449
+msgid "0 means no limit. A full slot is no longer offered to new subscribers for that day."
+msgstr ""
+
+#: src/Setup/SetupPage.php:459
+msgid "Your kitchen, packers and drivers"
+msgstr ""
+
+#: src/Setup/SetupPage.php:462
+msgid "Staff see production, pack boxes and deliver in the Operator App, on a tablet or phone:"
+msgstr ""
+
+#: src/Setup/SetupPage.php:466
+msgid "Give existing users a role here; the role is added beside the ones they have. To add someone new, create their user first under Users → Add New, then come back."
+msgstr ""
+
+#: src/Setup/SetupPage.php:467
+msgid "Staff already set up:"
+msgstr ""
+
+#: src/Setup/SetupPage.php:469
+msgid "Only an administrator can give users a role. Skip this step, or ask your administrator."
+msgstr ""
+
+#: src/Setup/SetupPage.php:478
+msgid "User"
+msgstr ""
+
+#: src/Setup/SetupPage.php:478
+msgid "Role"
+msgstr ""
+
+#. translators: %d: row number.
+#: src/Setup/SetupPage.php:481
+#, php-format
+msgid "Person %d"
+msgstr ""
+
+#: src/Setup/SetupPage.php:483
+msgid "Choose a user"
+msgstr ""
+
+#: src/Setup/SetupPage.php:483
+msgid "user"
+msgstr ""
+
+#: src/Setup/SetupPage.php:485
+msgid "role"
+msgstr ""
+
+#: src/Setup/SetupPage.php:489
+msgid "Kitchen staff see production totals and prep sheets. Packers pack boxes and print bag slips. Drivers see the day's route and mark deliveries delivered, with cash when it is due. Meals managers also change subscriptions for customers and close the day."
+msgstr ""
+
+#: src/Setup/SetupPage.php:498
+msgid "Try it with a demo"
+msgstr ""
+
+#: src/Setup/SetupPage.php:500
+msgid "The demo is loaded: its plan, meals, menus, delivery zone and slot, demo customers and their orders and deliveries are on your site. Remove it before you take real subscriptions; your own data stays."
+msgstr ""
+
+#: src/Setup/SetupPage.php:501
+msgid "Remove the demo, permanently"
+msgstr ""
+
+#: src/Setup/SetupPage.php:504
+msgid "Load a demo for your kind of business: a plan with eight meals and this week's and next week's menus, a delivery zone and slot when you have none, and eight demo customers who subscribed and paid (one in cash on delivery), picked meals or got the chef's choice at the cut-off, with this week's deliveries at every stage. Try production, packing, routes and the day close. It sends no email, and you can remove it in one step later."
+msgstr ""
+
+#: src/Setup/SetupPage.php:505
+msgid "Loading takes up to a minute: keep this page open until the next step appears."
+msgstr ""
+
+#: src/Setup/SetupPage.php:506
+msgid "Load the demo"
+msgstr ""
+
+#: src/Setup/SetupPage.php:513
+msgid "Check and finish"
+msgstr ""
+
+#: src/Setup/SetupPage.php:515
+msgid "When every check is ready, customers can subscribe. Finish now and fix the rest later if you like."
+msgstr ""
+
+#: src/Setup/SetupPage.php:524
+msgid "You are ready to take subscriptions"
+msgstr ""
+
+#: src/Setup/SetupPage.php:527
+msgid "Plan this week's menu"
+msgstr ""
+
+#: src/Setup/SetupPage.php:528
+msgid "Review your plans"
+msgstr ""
+
+#: src/Setup/SetupPage.php:529
+msgid "Open the Operator App"
+msgstr ""
+
+#: src/Setup/SetupPage.php:530
+msgid "Go to the Meals overview"
+msgstr ""
+
+#: src/Setup/SetupPage.php:531
+msgid "Run the setup again"
+msgstr ""
+
+#: src/Setup/SetupPage.php:644
+msgid "Skip for now"
+msgstr ""
+
+#: src/Setup/SetupPage.php:646
+msgid "Finish setup"
+msgstr ""
+
+#: src/Setup/SetupPage.php:646
+msgid "Save and continue"
+msgstr ""
+
+#. translators: %s: list of step names.
+#: src/Setup/SetupPage.php:662
+#, php-format
+msgid "Finish these steps first: %s."
+msgstr ""
+
+#: src/Setup/SetupPage.php:664
+msgid "You are not allowed to change this step."
+msgstr ""
+
+#: src/Setup/SetupPage.php:666
+msgid "This step cannot be skipped."
+msgstr ""
+
+#: src/Setup/SetupPage.php:673
+msgid "Choose what kind of business it is."
+msgstr ""
+
+#: src/Setup/SetupPage.php:674
+msgid "Give the plan a name."
+msgstr ""
+
+#: src/Setup/SetupPage.php:675
+msgid "Enter amounts as numbers, like 60 or 2.50."
+msgstr ""
+
+#: src/Setup/SetupPage.php:676
+msgid "Choose at least one delivery day."
+msgstr ""
+
+#: src/Setup/SetupPage.php:677
+msgid "One of the postcodes is not valid. Use a postcode, a wildcard like BS1* or a range like 90210...90299."
+msgstr ""
+
+#: src/Setup/SetupPage.php:678
+msgid "A delivery slot needs a name, a start before its end and at least one day."
+msgstr ""
+
+#: src/Setup/SetupPage.php:679
+msgid "Choose a user and a role on each row you fill in."
+msgstr ""
+
+#: src/Setup/SetupPage.php:680
+msgid "Some fields were not valid. Check them and save again."
+msgstr ""
+
+#: src/Setup/Steps/DeliveryStep.php:142
+msgid "Delivery area"
+msgstr ""
+
+#: src/Subscriptions/Cards.php:615
+msgid "Meal plan ordered"
+msgstr ""
+
+#. translators: %s: new state, e.g. "Active".
+#: src/Subscriptions/Cards.php:619
+#, php-format
+msgid "Now: %s"
+msgstr ""
+
+#. translators: %s: day.
+#: src/Subscriptions/Cards.php:622
+#, php-format
+msgid "Skipped %s"
+msgstr ""
+
+#. translators: %s: day.
+#: src/Subscriptions/Cards.php:625
+#, php-format
+msgid "Delivery back on %s"
+msgstr ""
+
+#. translators: 1: first day, 2: last day.
+#: src/Subscriptions/Cards.php:628
+#, php-format
+msgid "Paused %1$s to %2$s"
+msgstr ""
+
+#: src/Subscriptions/Cards.php:630
+#: src/Woo/Emails.php:173
+msgid "Resumed"
+msgstr ""
+
+#: src/Subscriptions/Cards.php:632
+msgid "Meals picked"
+msgstr ""
+
+#. translators: %s: week start.
+#: src/Subscriptions/Cards.php:635
+#, php-format
+msgid "Meals locked for %s"
+msgstr ""
+
+#: src/Subscriptions/ServiceError.php:52
+msgid "Someone else changed this. Here is how it looks now."
+msgstr ""
+
+#: src/Subscriptions/ServiceError.php:59
+msgid "That change is not possible now."
+msgstr ""
+
+#: src/Subscriptions/ServiceError.php:68
+msgid "The cut-off for that day has passed."
+msgstr ""
+
+#: src/Subscriptions/SubscriptionService.php:296
+msgid "Choose a pause that ends after it starts, within a year."
+msgstr ""
+
+#: src/Subscriptions/SubscriptionService.php:301
+msgid "This meal plan is already paused. Resume it first."
+msgstr ""
+
+#: src/Subscriptions/SubscriptionService.php:382
+msgid "This meal plan is not paused."
+msgstr ""
+
+#: src/Subscriptions/SubscriptionService.php:479
+msgid "That plan is not available."
+msgstr ""
+
+#: src/Subscriptions/SubscriptionService.php:527
+msgid "Choose a reason from the list."
+msgstr ""
+
+#: src/Subscriptions/SubscriptionService.php:560
+msgid "The meal plan was cancelled."
+msgstr ""
+
+#: src/Subscriptions/SubscriptionService.php:596
+#: assets/storefront/storefront-Co00Bns5.js:1
+msgid "There are no delivery dates open right now."
+msgstr ""
+
+#: src/Subscriptions/SubscriptionService.php:644
+#: src/Woo/PlanCheck.php:56
+#: assets/storefront/storefront-Co00Bns5.js:1
+msgid "We do not deliver to that postcode yet."
+msgstr ""
+
+#: src/Subscriptions/SubscriptionService.php:654
+#: src/Woo/PlanCheck.php:76
+msgid "Choose one of the delivery times."
+msgstr ""
+
+#: src/Subscriptions/SubscriptionService.php:662
+#: src/Woo/PlanCheck.php:89
+msgid "Choose preferences from the list."
+msgstr ""
+
+#: src/Subscriptions/SubscriptionService.php:712
+msgid "That delivery time is full on some days. Choose another time."
+msgstr ""
+
+#: src/Subscriptions/SubscriptionService.php:742
+#: src/Woo/PlanCheck.php:46
+msgid "Meal plans are not available yet."
+msgstr ""
+
+#: src/Woo/AccountTab.php:70
+#: src/Woo/AccountTab.php:74
+#: src/Woo/AccountTab.php:83
+msgid "My meal plan"
+msgstr ""
+
+#: src/Woo/DeliveryMethod.php:32
+msgid "Meal plan delivery"
+msgstr ""
+
+#: src/Woo/DeliveryMethod.php:33
+msgid "Charged on meal plan orders by LogicWeft Meals: the delivery zone's fee for each delivery of the cycle. Set the fees on the Meals → Delivery zones screen."
+msgstr ""
+
+#: src/Woo/Emails.php:167
+msgid "Welcome"
+msgstr ""
+
+#: src/Woo/Emails.php:167
+msgid "Meal plan: welcome"
+msgstr ""
+
+#: src/Woo/Emails.php:167
+msgid "Sent when a new subscriber's first cycle is paid."
+msgstr ""
+
+#: src/Woo/Emails.php:167
+msgid "Welcome to {site_title}"
+msgstr ""
+
+#: src/Woo/Emails.php:167
+msgid "Your meal plan has started"
+msgstr ""
+
+#: src/Woo/Emails.php:168
+#: assets/storefront/storefront-Co00Bns5.js:1
+msgid "Pick your meals"
+msgstr ""
+
+#: src/Woo/Emails.php:168
+msgid "Meal plan: pick your meals"
+msgstr ""
+
+#: src/Woo/Emails.php:168
+msgid "Sent when a week's menu is published, and before the cut-off when nothing is picked. Held during quiet hours."
+msgstr ""
+
+#: src/Woo/Emails.php:168
+msgid "Pick your meals for the week of {lwmeals_week}"
+msgstr ""
+
+#: src/Woo/Emails.php:168
+msgid "This week's menu is out"
+msgstr ""
+
+#: src/Woo/Emails.php:169
+msgid "Your week is locked"
+msgstr ""
+
+#: src/Woo/Emails.php:169
+msgid "Meal plan: week locked"
+msgstr ""
+
+#: src/Woo/Emails.php:169
+msgid "Sent at the cut-off with the meals and delivery days. Held during quiet hours."
+msgstr ""
+
+#: src/Woo/Emails.php:169
+msgid "Your meals for the week of {lwmeals_week}"
+msgstr ""
+
+#: src/Woo/Emails.php:170
+msgid "Meal plan: payment due"
+msgstr ""
+
+#: src/Woo/Emails.php:170
+msgid "Sent when a cycle's order is created and unpaid, and again when it becomes overdue."
+msgstr ""
+
+#: src/Woo/Emails.php:170
+msgid "Payment due for your meal plan"
+msgstr ""
+
+#: src/Woo/Emails.php:170
+msgid "Your next meal plan cycle"
+msgstr ""
+
+#: src/Woo/Emails.php:171
+msgid "Meal plan: out for delivery"
+msgstr ""
+
+#: src/Woo/Emails.php:171
+msgid "Sent when the driver starts the route (setting \"Send out for delivery\"). Held during quiet hours."
+msgstr ""
+
+#: src/Woo/Emails.php:171
+msgid "Your meals are on their way"
+msgstr ""
+
+#: src/Woo/Emails.php:172
+msgid "Meal plan: paused"
+msgstr ""
+
+#: src/Woo/Emails.php:172
+msgid "Sent when a meal plan is paused."
+msgstr ""
+
+#: src/Woo/Emails.php:172
+msgid "Your meal plan is paused"
+msgstr ""
+
+#: src/Woo/Emails.php:173
+msgid "Meal plan: resumed"
+msgstr ""
+
+#: src/Woo/Emails.php:173
+msgid "Sent when a pause ends early."
+msgstr ""
+
+#: src/Woo/Emails.php:173
+msgid "Your meal plan is back on"
+msgstr ""
+
+#: src/Woo/Emails.php:174
+msgid "Meal plan: cancelled"
+msgstr ""
+
+#: src/Woo/Emails.php:174
+msgid "Sent when a meal plan is cancelled."
+msgstr ""
+
+#: src/Woo/Emails.php:174
+msgid "Your meal plan is cancelled"
+msgstr ""
+
+#: src/Woo/Emails.php:185
+msgid "Hi {customer_name}, thank you: your {plan_name} has started. Your first delivery is on {first_delivery}."
+msgstr ""
+
+#: src/Woo/Emails.php:185
+msgid "Pick your meals, skip a day or pause any time before the cut-off in My meal plan: {account_url}"
+msgstr ""
+
+#: src/Woo/Emails.php:186
+msgid "Hi {customer_name}, the menu for the week of {week} is out. Choose your meals by {cutoff}; after that we choose for you."
+msgstr ""
+
+#: src/Woo/Emails.php:186
+msgid "Pick your meals: {account_url}"
+msgstr ""
+
+#: src/Woo/Emails.php:187
+msgid "Hi {customer_name}, your meals for the week of {week} are set:"
+msgstr ""
+
+#: src/Woo/Emails.php:188
+msgid "Hi {customer_name}, the next cycle of your {plan_name} ({period}) is ready: {amount}. Please pay by {cutoff} so your deliveries go ahead."
+msgstr ""
+
+#: src/Woo/Emails.php:188
+msgid "Pay now: {pay_url}"
+msgstr ""
+
+#: src/Woo/Emails.php:189
+msgid "Hi {customer_name}, your meals for today are on their way."
+msgstr ""
+
+#: src/Woo/Emails.php:190
+msgid "Hi {customer_name}, your {plan_name} is paused from {pause_from} to {pause_until}. You can resume early in My meal plan: {account_url}"
+msgstr ""
+
+#: src/Woo/Emails.php:191
+msgid "Hi {customer_name}, your {plan_name} is back on. See your upcoming deliveries in My meal plan: {account_url}"
+msgstr ""
+
+#: src/Woo/Emails.php:192
+msgid "Hi {customer_name}, your {plan_name} is cancelled. Deliveries you have already paid for still come. We hope to see you again."
+msgstr ""
+
+#: src/Woo/Emails.php:204
+msgid "Sam"
+msgstr ""
+
+#: src/Woo/Emails.php:205
+msgid "Lunch tiffin, veg"
+msgstr ""
+
+#: src/Woo/Emails.php:206
+msgid "Tuesday 1 December"
+msgstr ""
+
+#: src/Woo/Emails.php:207
+msgid "7 December"
+msgstr ""
+
+#: src/Woo/Emails.php:208
+msgid "Saturday 5 December, 11:59 pm"
+msgstr ""
+
+#: src/Woo/Emails.php:209
+msgid "Tuesday: Paneer tikka bowl × 2"
+msgstr ""
+
+#: src/Woo/Emails.php:210
+msgid "7 to 13 December"
+msgstr ""
+
+#: src/Woo/Emails.php:214
+msgid "14 December"
+msgstr ""
+
+#: src/Woo/Emails.php:215
+msgid "20 December"
+msgstr ""
+
+#: src/Woo/Emails.php:246
+msgid "there"
+msgstr ""
+
+#: src/Woo/Emails.php:247
+msgid "meal plan"
+msgstr ""
+
+#. translators: 1: first day, 2: last day.
+#: src/Woo/Emails.php:330
+#: assets/storefront/storefront-Co00Bns5.js:1
+#, php-format,js-format
+msgid "%1$s to %2$s"
+msgstr ""
+
+#: src/Woo/OrderDisplay.php:93
+#: src/Woo/OrderDisplay.php:112
+#: src/Woo/OrderDisplay.php:115
+msgid "Your meal plan"
+msgstr ""
+
+#: src/Woo/OrderDisplay.php:95
+msgid "Open My meal plan"
+msgstr ""
+
+#. translators: 1: plan name, 2: first day, 3: last day.
+#: src/Woo/OrderDisplay.php:126
+#, php-format
+msgid "Extras for your %1$s, %2$s to %3$s."
+msgstr ""
+
+#. translators: 1: plan name, 2: cycle number, 3: first day, 4: last day, 5: first delivery.
+#: src/Woo/OrderDisplay.php:129
+#, php-format
+msgid "%1$s, cycle %2$d: %3$s to %4$s. First delivery %5$s."
+msgstr ""
+
+#: src/Woo/OrderDisplay.php:154
+msgid "Not a meal plan order."
+msgstr ""
+
+#. translators: 1: subscription number, 2: its state.
+#: src/Woo/OrderDisplay.php:159
+#, php-format
+msgid "Subscription #%1$d: %2$s"
+msgstr ""
+
+#. translators: %s: cycle state.
+#: src/Woo/OrderDisplay.php:161
+#, php-format
+msgid "Cycle: %s"
+msgstr ""
+
+#: src/Woo/OrderDisplay.php:169
+msgid "No deliveries yet: they are written when the cycle is paid."
+msgstr ""
+
+#. translators: 1: cycle number, 2: first day, 3: last day.
+#: src/Woo/OrderDisplay.php:211
+#, php-format
+msgid "Cycle %1$d · %2$s – %3$s"
+msgstr ""
+
+#: src/Woo/PlanCart.php:63
+msgid "The cart is not available."
+msgstr ""
+
+#: src/Woo/PlanCart.php:77
+msgid "The plan could not be added to the cart."
+msgstr ""
+
+#: src/Woo/PlanCart.php:95
+msgid "Choose your start date and delivery details on the meal plans page first."
+msgstr ""
+
+#: src/Woo/PlanCart.php:99
+msgid "Finish your meal plan order first."
+msgstr ""
+
+#: src/Woo/PlanCart.php:141
+#: assets/storefront/storefront-Co00Bns5.js:1
+msgid "First delivery"
+msgstr ""
+
+#: src/Woo/PlanCheck.php:51
+msgid "That meal plan is not available."
+msgstr ""
+
+#: src/Woo/PlanCheck.php:61
+msgid "That is not one of the plan's delivery days."
+msgstr ""
+
+#: src/Woo/PlanCheck.php:65
+msgid "The first delivery date has passed. Choose another start date."
+msgstr ""
+
+#: src/Woo/PlanCheck.php:80
+msgid "That delivery time is full on your first day. Choose another time or day."
+msgstr ""
+
+#: src/Woo/PlanCheck.php:84
+msgid "Choose a delivery time."
+msgstr ""
+
+#: src/Woo/Storefront.php:56
+#: assets/storefront/storefront-Co00Bns5.js:1
+msgid "Weekly menu and meal picker"
+msgstr ""
+
+#: templates/print/bag-slips.php:15
+msgid "No boxes to print."
+msgstr ""
+
+#. translators: 1: quantity, 2: dish name.
+#: templates/print/bag-slips.php:36
+#, php-format
+msgid "%1$d × %2$s"
+msgstr ""
+
+#: templates/print/bag-slips.php:38
+msgid "extra"
+msgstr ""
+
+#. translators: %s: amount to collect.
+#: templates/print/bag-slips.php:45
+#, php-format
+msgid "Cash on delivery: collect %s"
+msgstr ""
+
+#. translators: %s: a date or a range of dates.
+#: templates/print/prep-sheet.php:15
+#, php-format
+msgid "Prep sheet: %s"
+msgstr ""
+
+#: templates/print/prep-sheet.php:25
+msgid "Totals frozen at the cut-off"
+msgstr ""
+
+#: templates/print/prep-sheet.php:33
+msgid "Of which"
+msgstr ""
+
+#: templates/print/prep-sheet.php:34
+msgid "Since the cut-off"
+msgstr ""
+
+#. translators: 1: number of boxes, 2: food preference, e.g. "No nuts".
+#: templates/print/prep-sheet.php:45
+#, php-format
+msgid "%1$d %2$s"
+msgstr ""
+
+#: assets/storefront/storefront-Co00Bns5.js:1
+msgid "Loading the menu…"
+msgstr ""
+
+#: assets/storefront/storefront-Co00Bns5.js:1
+msgid "Previous week"
+msgstr ""
+
+#: assets/storefront/storefront-Co00Bns5.js:1
+msgid "Next week"
+msgstr ""
+
+#: assets/storefront/storefront-Co00Bns5.js:1
+#, js-format
+msgid "%1$d of %2$d picked"
+msgstr ""
+
+#: assets/storefront/storefront-Co00Bns5.js:1
+#, js-format
+msgid "Choose by %s"
+msgstr ""
+
+#: assets/storefront/storefront-Co00Bns5.js:1
+msgid "Filter by label"
+msgstr ""
+
+#: assets/storefront/storefront-Co00Bns5.js:1
+msgid "All"
+msgstr ""
+
+#: assets/storefront/storefront-Co00Bns5.js:1
+msgid "The kitchen is closed this day."
+msgstr ""
+
+#: assets/storefront/storefront-Co00Bns5.js:1
+#, js-format
+msgid "%1$d of %2$d"
+msgstr ""
+
+#: assets/storefront/storefront-Co00Bns5.js:1
+msgid "Chosen for you at the cut-off"
+msgstr ""
+
+#: assets/storefront/storefront-Co00Bns5.js:1
+#, js-format
+msgid "%1$s on %2$s"
+msgstr ""
+
+#: assets/storefront/storefront-Co00Bns5.js:1
+#, js-format
+msgid "One less %s"
+msgstr ""
+
+#: assets/storefront/storefront-Co00Bns5.js:1
+#, js-format
+msgid "One more %s"
+msgstr ""
+
+#: assets/storefront/storefront-Co00Bns5.js:1
+#, js-format
+msgid "extra, %s"
+msgstr ""
+
+#: assets/storefront/storefront-Co00Bns5.js:1
+#, js-format
+msgid "Extra %1$s on %2$s"
+msgstr ""
+
+#: assets/storefront/storefront-Co00Bns5.js:1
+#, js-format
+msgid "One less extra %s"
+msgstr ""
+
+#: assets/storefront/storefront-Co00Bns5.js:1
+#, js-format
+msgid "One more extra %s"
+msgstr ""
+
+#: assets/storefront/storefront-Co00Bns5.js:1
+msgid "Choose a plan in this block's settings to show its menu."
+msgstr ""
+
+#: assets/storefront/storefront-Co00Bns5.js:1
+msgid "Weekly menu"
+msgstr ""
+
+#: assets/storefront/storefront-Co00Bns5.js:1
+msgid "You have no meal plan yet."
+msgstr ""
+
+#: assets/storefront/storefront-Co00Bns5.js:1
+msgid "Your meal plans"
+msgstr ""
+
+#: assets/storefront/storefront-Co00Bns5.js:1
+msgid "Loading your meal plan…"
+msgstr ""
+
+#: assets/storefront/storefront-Co00Bns5.js:1
+#, js-format
+msgid "Pay by %s so your deliveries go ahead."
+msgstr ""
+
+#: assets/storefront/storefront-Co00Bns5.js:1
+msgid "Pay now"
+msgstr ""
+
+#: assets/storefront/storefront-Co00Bns5.js:1
+#, js-format
+msgid "Paused from %1$s to %2$s"
+msgstr ""
+
+#: assets/storefront/storefront-Co00Bns5.js:1
+#, js-format
+msgid "From your next cycle: %s"
+msgstr ""
+
+#: assets/storefront/storefront-Co00Bns5.js:1
+#, js-format
+msgid "Credit: %s, taken off your next orders."
+msgstr ""
+
+#: assets/storefront/storefront-Co00Bns5.js:1
+msgid "Your meal plan is back on."
+msgstr ""
+
+#: assets/storefront/storefront-Co00Bns5.js:1
+msgid "Change plan"
+msgstr ""
+
+#: assets/storefront/storefront-Co00Bns5.js:1
+msgid "Your meal plan is restarted. Pay to start your deliveries."
+msgstr ""
+
+#: assets/storefront/storefront-Co00Bns5.js:1
+msgid "Restart my plan"
+msgstr ""
+
+#: assets/storefront/storefront-Co00Bns5.js:1
+msgid "Delivery details"
+msgstr ""
+
+#: assets/storefront/storefront-Co00Bns5.js:1
+msgid "Your meal plan is paused."
+msgstr ""
+
+#: assets/storefront/storefront-Co00Bns5.js:1
+msgid "Your new plan starts with your next cycle."
+msgstr ""
+
+#: assets/storefront/storefront-Co00Bns5.js:1
+msgid "Your meal plan is cancelled."
+msgstr ""
+
+#: assets/storefront/storefront-Co00Bns5.js:1
+msgid "Your delivery details are saved."
+msgstr ""
+
+#: assets/storefront/storefront-Co00Bns5.js:1
+#, js-format
+msgid "%s is skipped."
+msgstr ""
+
+#: assets/storefront/storefront-Co00Bns5.js:1
+#, js-format
+msgid "%s is back on."
+msgstr ""
+
+#: assets/storefront/storefront-Co00Bns5.js:1
+#, js-format
+msgid "Order %s"
+msgstr ""
+
+#: assets/storefront/storefront-Co00Bns5.js:1
+msgid "Pay for extras"
+msgstr ""
+
+#: assets/storefront/storefront-Co00Bns5.js:1
+msgid "Kitchen closed"
+msgstr ""
+
+#: assets/storefront/storefront-Co00Bns5.js:1
+msgid "Meals not picked yet"
+msgstr ""
+
+#: assets/storefront/storefront-Co00Bns5.js:1
+#, js-format
+msgid "Undo skip on %s"
+msgstr ""
+
+#: assets/storefront/storefront-Co00Bns5.js:1
+msgid "Undo skip"
+msgstr ""
+
+#: assets/storefront/storefront-Co00Bns5.js:1
+#, js-format
+msgid "Skip %s"
+msgstr ""
+
+#: assets/storefront/storefront-Co00Bns5.js:1
+msgid "Locked"
+msgstr ""
+
+#: assets/storefront/storefront-Co00Bns5.js:1
+msgid "Pause from"
+msgstr ""
+
+#: assets/storefront/storefront-Co00Bns5.js:1
+msgid "Until (inclusive)"
+msgstr ""
+
+#: assets/storefront/storefront-Co00Bns5.js:1
+msgid "Pause deliveries"
+msgstr ""
+
+#: assets/storefront/storefront-Co00Bns5.js:1
+msgid "New plan"
+msgstr ""
+
+#: assets/storefront/storefront-Co00Bns5.js:1
+msgid "It starts with your next cycle."
+msgstr ""
+
+#: assets/storefront/storefront-Co00Bns5.js:1
+msgid "Choose a plan"
+msgstr ""
+
+#: assets/storefront/storefront-Co00Bns5.js:1
+msgid "Why are you cancelling? (optional)"
+msgstr ""
+
+#: assets/storefront/storefront-Co00Bns5.js:1
+msgid "No reason"
+msgstr ""
+
+#: assets/storefront/storefront-Co00Bns5.js:1
+msgid "Deliveries you have already paid for still come."
+msgstr ""
+
+#: assets/storefront/storefront-Co00Bns5.js:1
+msgid "Cancel my meal plan"
+msgstr ""
+
+#: assets/storefront/storefront-Co00Bns5.js:1
+msgid "Save details"
+msgstr ""
+
+#: assets/storefront/storefront-Co00Bns5.js:1
+msgid "a month"
+msgstr ""
+
+#: assets/storefront/storefront-Co00Bns5.js:1
+msgid "a week"
+msgstr ""
+
+#: assets/storefront/storefront-Co00Bns5.js:1
+#, js-format
+msgid "%1$d meals per delivery, %2$d deliveries a week"
+msgstr ""
+
+#: assets/storefront/storefront-Co00Bns5.js:1
+msgid "fixed menu"
+msgstr ""
+
+#: assets/storefront/storefront-Co00Bns5.js:1
+#, js-format
+msgid "%d meals a week"
+msgstr ""
+
+#: assets/storefront/storefront-Co00Bns5.js:1
+msgid "The meal plans could not be loaded."
+msgstr ""
+
+#: assets/storefront/storefront-Co00Bns5.js:1
+msgid "No meal plans are on offer right now."
+msgstr ""
+
+#: assets/storefront/storefront-Co00Bns5.js:1
+#, js-format
+msgid "%1$s %2$s"
+msgstr ""
+
+#: assets/storefront/storefront-Co00Bns5.js:1
+#, js-format
+msgid "%s a meal"
+msgstr ""
+
+#: assets/storefront/storefront-Co00Bns5.js:1
+#, js-format
+msgid "First delivery %s"
+msgstr ""
+
+#: assets/storefront/storefront-Co00Bns5.js:1
+#, js-format
+msgid "Choose this plan: %s"
+msgstr ""
+
+#: assets/storefront/storefront-Co00Bns5.js:1
+msgid "Choose this plan"
+msgstr ""
+
+#: assets/storefront/storefront-Co00Bns5.js:1
+msgid "Loading meal plans…"
+msgstr ""
+
+#: assets/storefront/storefront-Co00Bns5.js:1
+msgid "Back to all plans"
+msgstr ""
+
+#: assets/storefront/storefront-Co00Bns5.js:1
+msgid "Your postcode"
+msgstr ""
+
+#: assets/storefront/storefront-Co00Bns5.js:1
+msgid "We check that we deliver to you."
+msgstr ""
+
+#: assets/storefront/storefront-Co00Bns5.js:1
+#, js-format
+msgid "We deliver to %s."
+msgstr ""
+
+#: assets/storefront/storefront-Co00Bns5.js:1
+#, js-format
+msgid "Delivery %s each time."
+msgstr ""
+
+#: assets/storefront/storefront-Co00Bns5.js:1
+msgid "Delivery is free."
+msgstr ""
+
+#: assets/storefront/storefront-Co00Bns5.js:1
+#, js-format
+msgid "Order by %s for the first date."
+msgstr ""
+
+#: assets/storefront/storefront-Co00Bns5.js:1
+msgid "Food preferences (optional)"
+msgstr ""
+
+#: assets/storefront/storefront-Co00Bns5.js:1
+msgid "Your meal plans appear here, with the postcode check and sign-up."
+msgstr ""
+
+#: assets/storefront/storefront-Co00Bns5.js:1
+msgid "The weekly menu appears here; subscribers pick their meals."
+msgstr ""

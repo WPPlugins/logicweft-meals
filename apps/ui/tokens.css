@@ -1,0 +1,159 @@
+/* Tokens compiled by wc-ops-core (ADR-007) from ui/design/tokens.json; scoped to the three roots, never :root. Do not edit. */
+
+.lwmeals-app, .lwmeals-shell, .lwmeals-admin {
+  --lwmeals-surface: #faf7f2;
+  --lwmeals-surface-raised: #ffffff;
+  --lwmeals-surface-sunken: #f1ece3;
+  --lwmeals-line: #e4dccf;
+  --lwmeals-line-strong: #c9bfae;
+  --lwmeals-ink: #1e1a16;
+  --lwmeals-ink-muted: #675d54;
+  --lwmeals-ink-faint: #9a8f85;
+  --lwmeals-brand: #1e6b4f;
+  --lwmeals-brand-strong: #175640;
+  --lwmeals-brand-soft: #e2f0e8;
+  --lwmeals-on-brand: #ffffff;
+  --lwmeals-brand-text: #1e6b4f;
+  --lwmeals-success: var(--lwmeals-brand);
+  --lwmeals-success-soft: var(--lwmeals-brand-soft);
+  --lwmeals-warn: #9a5b00;
+  --lwmeals-warn-soft: #fbefd6;
+  --lwmeals-danger: #b42318;
+  --lwmeals-danger-soft: #fce8e6;
+  --lwmeals-info: #1d4ed8;
+  --lwmeals-info-soft: #e3ebfd;
+  --lwmeals-unpaid: #6d28d9;
+  --lwmeals-unpaid-soft: #ede9fe;
+  --lwmeals-veg: #1e8e3e;
+  --lwmeals-nonveg: #8b2e1e;
+  --lwmeals-focus: #1d4ed8;
+  --lwmeals-overlay: #1e1a16a6;
+  --lwmeals-shadow-sm: 0 1px 2px #1e1a1614;
+  --lwmeals-shadow-md: 0 8px 24px #1e1a1624;
+}
+
+.lwmeals-app[data-theme="dark"], .lwmeals-shell[data-theme="dark"], .lwmeals-admin[data-theme="dark"] {
+  --lwmeals-surface: #151311;
+  --lwmeals-surface-raised: #1f1b18;
+  --lwmeals-surface-sunken: #2a2521;
+  --lwmeals-line: #3a332d;
+  --lwmeals-line-strong: #55493f;
+  --lwmeals-ink: #f2ece4;
+  --lwmeals-ink-muted: #b5aa9e;
+  --lwmeals-ink-faint: #7e736a;
+  --lwmeals-brand: #4cb688;
+  --lwmeals-brand-strong: #6fcaa2;
+  --lwmeals-brand-soft: #163327;
+  --lwmeals-on-brand: #0b1f17;
+  --lwmeals-brand-text: #5fc395;
+  --lwmeals-success: var(--lwmeals-brand);
+  --lwmeals-success-soft: var(--lwmeals-brand-soft);
+  --lwmeals-warn: #f2b65b;
+  --lwmeals-warn-soft: #3a2b10;
+  --lwmeals-danger: #f28b82;
+  --lwmeals-danger-soft: #3d1a17;
+  --lwmeals-info: #8ab4f8;
+  --lwmeals-info-soft: #17244a;
+  --lwmeals-unpaid: #c4b5fd;
+  --lwmeals-unpaid-soft: #2b2250;
+  --lwmeals-veg: #3fbf65;
+  --lwmeals-nonveg: #e07a66;
+  --lwmeals-focus: #8ab4f8;
+  --lwmeals-overlay: #000000b3;
+  --lwmeals-shadow-sm: 0 1px 2px #00000066;
+  --lwmeals-shadow-md: 0 8px 24px #00000099;
+}
+
+.lwmeals-app[data-theme="admin"], .lwmeals-shell[data-theme="admin"], .lwmeals-admin[data-theme="admin"] {
+  --lwmeals-surface: #f0f0f1;
+  --lwmeals-surface-raised: #ffffff;
+  --lwmeals-surface-sunken: #f6f7f7;
+  --lwmeals-line: #c3c4c7;
+  --lwmeals-line-strong: #8c8f94;
+  --lwmeals-ink: #1d2327;
+  --lwmeals-ink-muted: #50575e;
+  --lwmeals-ink-faint: #787c82;
+  --lwmeals-brand: #1e6b4f;
+  --lwmeals-brand-strong: #175640;
+  --lwmeals-brand-soft: #e2f0e8;
+  --lwmeals-on-brand: #ffffff;
+  --lwmeals-brand-text: #1e6b4f;
+  --lwmeals-success: var(--lwmeals-brand);
+  --lwmeals-success-soft: var(--lwmeals-brand-soft);
+  --lwmeals-warn: #9a5b00;
+  --lwmeals-warn-soft: #fbefd6;
+  --lwmeals-danger: #b42318;
+  --lwmeals-danger-soft: #fce8e6;
+  --lwmeals-info: #1d4ed8;
+  --lwmeals-info-soft: #e3ebfd;
+  --lwmeals-unpaid: #6d28d9;
+  --lwmeals-unpaid-soft: #ede9fe;
+  --lwmeals-veg: #1e8e3e;
+  --lwmeals-nonveg: #8b2e1e;
+  --lwmeals-focus: #2271b1;
+  --lwmeals-overlay: #1e1a16a6;
+  --lwmeals-shadow-sm: 0 1px 1px #0000000a;
+  --lwmeals-shadow-md: 0 8px 24px #1d232724;
+}
+
+.lwmeals-app, .lwmeals-shell, .lwmeals-admin {
+  --lwmeals-space-1: 4px;
+  --lwmeals-space-2: 8px;
+  --lwmeals-space-3: 12px;
+  --lwmeals-space-4: 16px;
+  --lwmeals-space-5: 20px;
+  --lwmeals-space-6: 24px;
+  --lwmeals-space-8: 32px;
+  --lwmeals-space-10: 40px;
+  --lwmeals-space-12: 48px;
+  --lwmeals-touch: 44px;
+  --lwmeals-touch-staff: 56px;
+  --lwmeals-row-admin: 32px;
+  --lwmeals-measure: 60ch;
+  --lwmeals-radius-xs: 4px;
+  --lwmeals-radius-sm: 6px;
+  --lwmeals-radius-md: 10px;
+  --lwmeals-radius-lg: 14px;
+  --lwmeals-radius-xl: 20px;
+  --lwmeals-radius-pill: 999px;
+  --lwmeals-radius-ctl: 10px;
+  --lwmeals-z-sticky: 8000;
+  --lwmeals-z-cartbar: 9000;
+  --lwmeals-z-overlay: 9100;
+  --lwmeals-z-sheet: 9200;
+  --lwmeals-z-toast: 9300;
+  --lwmeals-font-display: "Manrope", "Inter", system-ui, sans-serif;
+  --lwmeals-font-sans: "Inter", "Noto Sans", system-ui, -apple-system, sans-serif;
+  --lwmeals-font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+  --font-display: "Manrope", "Inter", system-ui, sans-serif;
+  --font-sans: "Inter", "Noto Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+.lwmeals-display-xl { font-family: var(--lwmeals-font-display); font-size: 40px; line-height: 44px; font-weight: 800; letter-spacing: -0.02em; }
+
+.lwmeals-display-l { font-family: var(--lwmeals-font-display); font-size: 28px; line-height: 32px; font-weight: 700; letter-spacing: -0.01em; }
+
+.lwmeals-title { font-family: var(--lwmeals-font-display); font-size: 22px; line-height: 28px; font-weight: 700; }
+
+.lwmeals-heading { font-family: var(--lwmeals-font-display); font-size: 18px; line-height: 24px; font-weight: 600; }
+
+.lwmeals-order-number { font-family: var(--lwmeals-font-display); font-size: 28px; line-height: 32px; font-weight: 800; }
+
+.lwmeals-body { font-family: var(--lwmeals-font-sans); font-size: 15px; line-height: 22px; font-weight: 400; }
+
+.lwmeals-body-strong { font-family: var(--lwmeals-font-sans); font-size: 15px; line-height: 22px; font-weight: 600; }
+
+.lwmeals-small { font-family: var(--lwmeals-font-sans); font-size: 13px; line-height: 18px; font-weight: 400; }
+
+.lwmeals-label { font-family: var(--lwmeals-font-sans); font-size: 13px; line-height: 16px; font-weight: 600; }
+
+.lwmeals-caption { font-family: var(--lwmeals-font-sans); font-size: 12px; line-height: 16px; font-weight: 500; }
+
+.lwmeals-money { font-family: var(--lwmeals-font-sans); font-size: 16px; line-height: 20px; font-weight: 600; }
+
+.lwmeals-money-l { font-family: var(--lwmeals-font-sans); font-size: 24px; line-height: 28px; font-weight: 700; }
+
+.lwmeals-timer { font-family: var(--lwmeals-font-sans); font-size: 20px; line-height: 24px; font-weight: 700; }
+
+.lwmeals-code { font-family: var(--lwmeals-font-mono); font-size: 13px; line-height: 18px; font-weight: 500; }

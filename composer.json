@@ -1,0 +1,19 @@
+{
+    "name": "logicweft/logicweft-meals",
+    "description": "Meal subscriptions on WooCommerce: plans, a weekly menu, meal picks, skips and pauses before a cut-off, pay each cycle, and an Operator App for the kitchen, packers and drivers.",
+    "type": "wordpress-plugin",
+    "license": "GPL-2.0-or-later",
+    "require": {
+        "php": ">=8.1"
+    },
+    "autoload": {
+        "psr-4": {
+            "LogicWeft\\Meals\\": "src/"
+        }
+    },
+    "config": {
+        "allow-plugins": {
+            "dealerdirect/phpcodesniffer-composer-installer": true
+        }
+    }
+}

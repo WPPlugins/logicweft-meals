@@ -1,0 +1,14 @@
+{
+  "name": "@lwmeals/ui",
+  "private": true,
+  "description": "LogicWeft Meals's stylesheets, compiled from wc-ops-core's design tokens and component CSS with the lwmeals- prefix (core ADR-007). Generated files: do not edit; change the core and rebuild.",
+  "license": "GPL-2.0-or-later",
+  "type": "module",
+  "scripts": {
+    "build": "wc-ops-ui --prefix lwmeals --out .",
+    "test": "wc-ops-ui --prefix lwmeals --out . --check"
+  },
+  "dependencies": {
+    "@logicweft/wc-ops-core-ui": "workspace:*"
+  }
+}

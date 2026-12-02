@@ -1,0 +1,42 @@
+<?php
+/**
+ * Where audit rows go.
+ *
+ * @package WcOpsCore
+ */
+
+declare(strict_types=1);
+
+namespace LogicWeft\Meals\Vendor\WcOpsCore\DayClose;
+
+/**
+ * NullAuditStore keeps nothing; WpdbAuditStore keeps rows in the plugin's own table (ADR-003 §5).
+ */
+interface AuditStore {
+
+	/**
+	 * Stores an entry.
+	 *
+	 * @param AuditEntry $entry Entry.
+	 * @return int Row id; 0 when nothing was kept.
+	 */
+	public function add( AuditEntry $entry ): int;
+
+	/**
+	 * Entries about one thing, newest first.
+	 *
+	 * @param string $entity    Entity.
+	 * @param int    $entity_id Its id.
+	 * @param int    $limit     At most this many.
+	 * @return list<array<string, mixed>>
+	 */
+	public function for_entity( string $entity, int $entity_id, int $limit = 200 ): array;
+
+	/**
+	 * Deletes entries older than a time.
+	 *
+	 * @param int $before Unix time.
+	 * @return int Rows deleted.
+	 */
+	public function prune( int $before ): int;
+}

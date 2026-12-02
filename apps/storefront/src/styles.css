@@ -1,0 +1,148 @@
+/* Storefront layout; colours and type come from the generated tokens (apps/ui), scoped to the root's lwmeals-app
+   class. Customer touch targets 44px. The theme's page shows through, and text starts on the reading side (RTL). */
+.lwmeals-storefront {
+  display: grid;
+  gap: 16px;
+  background: transparent;
+  text-align: start;
+}
+.lwmeals-plans {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 16px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.lwmeals-plan-card,
+.lwmeals-subscribe,
+.lwmeals-subscription,
+.lwmeals-picker,
+.lwmeals-menu {
+  display: grid;
+  gap: 12px;
+  padding: 16px;
+  border: 1px solid var(--lwmeals-line);
+  border-radius: 12px;
+}
+.lwmeals-plan-card img,
+.lwmeals-meal img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+.lwmeals-meal img {
+  width: 56px;
+  height: 56px;
+  object-fit: cover;
+}
+.lwmeals-price {
+  font-weight: 600;
+}
+.lwmeals-labels {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.lwmeals-label {
+  padding: 2px 8px;
+  border-radius: 999px;
+  border: 1px solid currentColor;
+  font-size: 0.85em;
+}
+.lwmeals-postcode,
+.lwmeals-form {
+  display: grid;
+  gap: 12px;
+}
+.lwmeals-choices {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+.lwmeals-choices legend {
+  width: 100%;
+  margin-bottom: 8px;
+  font-weight: 600;
+}
+.lwmeals-input {
+  min-height: 44px;
+  width: 100%;
+  box-sizing: border-box;
+}
+.lwmeals-picker__head,
+.lwmeals-subscription__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+.lwmeals-filters,
+.lwmeals-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.lwmeals-day {
+  display: grid;
+  gap: 8px;
+}
+.lwmeals-meals,
+.lwmeals-locked,
+.lwmeals-deliveries,
+.lwmeals-cycles {
+  display: grid;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.lwmeals-meal,
+.lwmeals-delivery,
+.lwmeals-cycles li {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 12px;
+  min-height: 44px;
+}
+.lwmeals-meal__name,
+.lwmeals-delivery__day {
+  flex: 1 1 160px;
+  font-weight: 600;
+}
+.lwmeals-meal__allergens {
+  order: 1; /* Under the name and the counter, so every row keeps its counter on the same side. */
+  flex-basis: 100%;
+  font-size: 0.85em;
+}
+.lwmeals-counter {
+  margin: 0;
+}
+.lwmeals-block-placeholder {
+  padding: 24px;
+  border: 1px dashed currentColor;
+  text-align: center;
+}
+
+/* Themes style lists, paragraphs and buttons inside the post content (`.entry-content ul`, `.entry-content p`,
+   `button { padding }`). These rules carry the root's two classes so they win over those without !important. */
+.lwmeals-storefront.lwmeals-app {
+  margin-block: 0 24px;
+}
+.lwmeals-storefront.lwmeals-app :is(ul, ol, li, p, h2, h3, h4, figure) {
+  margin: 0;
+}
+.lwmeals-storefront.lwmeals-app :is(ul, ol) {
+  padding: 0;
+  list-style: none;
+}
+.lwmeals-storefront.lwmeals-app .lwmeals-stepper__btn {
+  box-sizing: border-box;
+  min-width: var(--lwmeals-touch);
+  padding: 0;
+  line-height: 1;
+}

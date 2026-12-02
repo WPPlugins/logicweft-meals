@@ -1,0 +1,12 @@
+{
+  "src/main.tsx": {
+    "file": "storefront-BhRBxDu7.js",
+    "name": "main",
+    "src": "src/main.tsx",
+    "isEntry": true
+  },
+  "style.css": {
+    "file": "storefront-BddhK9Ad.css",
+    "src": "style.css"
+  }
+}

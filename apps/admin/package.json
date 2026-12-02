@@ -1,0 +1,27 @@
+{
+  "name": "@lwmeals/admin",
+  "private": true,
+  "description": "LogicWeft Meals admin screens (plans, menu planner, kitchen days, delivery zones, delivery slots, settings), built into assets/admin and enqueued by src/Menus/Admin/Screens.php through the core's Assets layer.",
+  "license": "GPL-2.0-or-later",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -p tsconfig.json --noEmit && vite build",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@logicweft/wc-ops-core-ui": "workspace:*",
+    "@lwmeals/ui": "workspace:*",
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.31",
+    "@types/react-dom": "^18.3.7",
+    "@vitejs/plugin-react": "^4.3.4",
+    "jsdom": "^25.0.1",
+    "typescript": "^5.5",
+    "vite": "^5.4",
+    "vitest": "^2.1"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "name": "@lwmeals/storefront",
+  "private": true,
+  "description": "LogicWeft Meals customer pages: the plans block (postcode check, delivery time, first delivery, preferences, add to cart), the weekly menu and meal picker, and My meal plan. Built to assets/storefront as one classic script that uses WordPress's React.",
+  "license": "GPL-2.0-or-later",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -p tsconfig.json --noEmit && vite build",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@logicweft/wc-ops-core-ui": "workspace:*",
+    "@lwmeals/ui": "workspace:*",
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  },
+  "devDependencies": {
+    "@testing-library/dom": "^10.4.0",
+    "@testing-library/jest-dom": "^6.9.1",
+    "@testing-library/react": "^16.1.0",
+    "@testing-library/user-event": "^14.5.2",
+    "@types/node": "^22.10.0",
+    "@types/react": "^18.3.31",
+    "@types/react-dom": "^18.3.7",
+    "@vitejs/plugin-react": "^4.3.4",
+    "jsdom": "^25.0.1",
+    "typescript": "^5.5",
+    "vite": "^5.4",
+    "vitest": "^2.1"
+  }
+}

@@ -1,0 +1,1 @@
+import{u as s,j as i,i as e,E as a}from"./main-D94QJCSQ.js";function c({label:n,params:o,variant:t="secondary"}){const{config:r}=s();return i(e,{variant:t,size:"staff",onClick:()=>window.open(a(r,o),"_blank","noopener"),children:n})}export{c as P};
